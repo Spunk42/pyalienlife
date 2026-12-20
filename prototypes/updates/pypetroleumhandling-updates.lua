@@ -59,18 +59,12 @@ RECIPE("soot-to-lead"):remove_unlock("oil-sands"):add_unlock("soot-separation")
 RECIPE("soot-to-silver"):remove_unlock("oil-sands"):add_unlock("soot-separation")
 RECIPE("soot-to-gold"):remove_unlock("oil-sands"):add_unlock("soot-separation")
 
-RECIPE("guar-separation"):remove_unlock("oil-machines-mk02")
-data.raw.recipe["guar-separation"].hidden = true
-RECIPE("guar-01"):remove_unlock("oil-machines-mk01")
-data.raw.recipe["guar-01"].hidden = true
-RECIPE("guar-02"):remove_unlock("coal-processing-2")
-data.raw.recipe["guar-02"].hidden = true
-RECIPE("guar-03"):remove_unlock("coal-processing-2")
-data.raw.recipe["guar-03"].hidden = true
-RECIPE("guar-04"):remove_unlock("coal-processing-2")
-data.raw.recipe["guar-04"].hidden = true
-RECIPE("guar-05"):remove_unlock("fertilizer")
-data.raw.recipe["guar-05"].hidden = true
+RECIPE("guar-separation"):remove_unlock("oil-machines-mk02"):hide()
+RECIPE("guar-01"):remove_unlock("oil-machines-mk01"):hide()
+RECIPE("guar-02"):remove_unlock("coal-processing-2"):hide()
+RECIPE("guar-03"):remove_unlock("coal-processing-2"):hide()
+RECIPE("guar-04"):remove_unlock("coal-processing-2"):hide()
+RECIPE("guar-05"):remove_unlock("fertilizer"):hide()
 RECIPE("guar-gum"):add_unlock("guar")
 data.raw.recipe["guar-gum"].subgroup = nil
 data.raw.recipe["guar-gum"].order = nil  --should inherit from item
