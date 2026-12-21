@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-sample",
     categories = {"nursery"},
@@ -25,7 +25,7 @@ RECIPE {
     order = "a-sample",
 }:add_unlock("navens")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-codex",
     categories = {"crafting"},
@@ -41,7 +41,7 @@ RECIPE {
     },
 }:add_unlock("navens")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-spore",
     categories = {"spore"},

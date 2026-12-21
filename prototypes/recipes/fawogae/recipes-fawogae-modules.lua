@@ -5,7 +5,7 @@
 --mk02--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-mk02",
     categories = {"fawogae"},
@@ -33,7 +33,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("fawogae-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-mk02-breeder",
     categories = {"fawogae"},
@@ -47,7 +47,7 @@ RECIPE {
         {type = "fluid", name = "water",              amount = 750},
     },
     results = {
-        {type = "item", name = "fawogae-mk02", amount = 2,},
+        {type = "item", name = "fawogae-mk02", amount = 2},
         {type = "item", name = "fawogae-mk02", amount = 1, independent_probability = 0.5},
     },
     main_product = "fawogae-mk02",
@@ -64,7 +64,7 @@ RECIPE {
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-mk03",
     categories = {"fawogae"},
@@ -90,10 +90,10 @@ RECIPE {
         {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk03.png",           icon_size = 64},
         {icon = "__pycoalprocessinggraphics__/graphics/icons/fawogae-icon.png", icon_size = 32, scale = 0.7},
     },
-    icon_size = 64
+    icon_size = 64,
 }:add_unlock("fawogae-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-mk03-breeder",
     categories = {"fawogae"},
@@ -109,7 +109,7 @@ RECIPE {
         {type = "fluid", name = "blood",              amount = 100},
     },
     results = {
-        {type = "item", name = "fawogae-mk03", amount = 2,},
+        {type = "item", name = "fawogae-mk03", amount = 2},
         {type = "item", name = "fawogae-mk03", amount = 1, independent_probability = 0.5},
     },
     main_product = "fawogae-mk03",
@@ -126,7 +126,7 @@ RECIPE {
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-mk04",
     categories = {"fawogae"},
@@ -152,10 +152,10 @@ RECIPE {
         {icon = "__pyalienlifegraphics2__/graphics/icons/c-mk04.png",           icon_size = 64},
         {icon = "__pycoalprocessinggraphics__/graphics/icons/fawogae-icon.png", icon_size = 32, scale = 0.7},
     },
-    icon_size = 64
+    icon_size = 64,
 }:add_unlock("fawogae-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "fawogae-mk04-breeder",
     categories = {"fawogae"},

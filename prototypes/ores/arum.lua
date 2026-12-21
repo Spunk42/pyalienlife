@@ -1,4 +1,4 @@
-ENTITY {
+ENTITY{
     type = "resource",
     name = "arum",
     category = "arum",
@@ -13,7 +13,7 @@ ENTITY {
         -- mining_particle = "aluminium-ore-particle",
         mining_time = 2,
         results = {
-            {type = "item", name = "cadaveric-arum", amount = 1}
+            {type = "item", name = "cadaveric-arum", amount = 1},
         },
         --fluid_amount = 100,
         --required_fluid = "coal-gas"
@@ -31,12 +31,12 @@ ENTITY {
             variation_count = 1,
             scale = 0.5,
             shift = util.by_pixel(0, -16),
-        }
-    }
+        },
+    },
 }
 
 
-data:extend {
+data:extend{
     {
         type = "tree",
         name = "arum-fake",
@@ -49,7 +49,7 @@ data:extend {
             count = 4,
             mining_particle = "wooden-particle",
             mining_time = 0.5,
-            result = "wood"
+            result = "wood",
         },
         emissions_per_second = {pollution = -0.001},
         max_health = 20,
@@ -68,7 +68,7 @@ data:extend {
                 height = 160,
                 scale = 0.5,
                 shift = util.by_pixel(0, -16),
-            }
-        }
-    }
+            },
+        },
+    },
 }

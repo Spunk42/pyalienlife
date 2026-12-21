@@ -4,7 +4,7 @@
 
 --mk02--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grod-mk02",
     categories = {"grod"},
@@ -31,7 +31,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("grod-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grod-mk02-breeder",
     categories = {"grod"},
@@ -57,10 +57,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-grod",
-    order = "e-breeder-mk02"
-}:add_unlock("grod-mk02"):add_ingredient {type = "item", name = "urea", amount = 10}
+    order = "e-breeder-mk02",
+}:add_unlock("grod-mk02"):add_ingredient{type = "item", name = "urea", amount = 10}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grod-seeds-mk02-breeder",
     categories = {"grod"},
@@ -76,7 +76,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("grod-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grod-seeds-mk02-soaker",
     categories = {"chemistry"},
@@ -100,7 +100,7 @@ RECIPE {
 
 --mk03--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grod-mk03",
     categories = {"grod"},
@@ -128,7 +128,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("grod-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grod-mk03-breeder",
     categories = {"grod"},
@@ -156,10 +156,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-grod",
-    order = "e-breeder-mk03"
-}:add_unlock("grod-mk03"):add_ingredient {type = "item", name = "urea", amount = 10}
+    order = "e-breeder-mk03",
+}:add_unlock("grod-mk03"):add_ingredient{type = "item", name = "urea", amount = 10}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grod-seeds-mk03-breeder",
     categories = {"grod"},
@@ -175,7 +175,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("grod-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grod-seeds-mk03-soaker",
     categories = {"chemistry"},
@@ -199,7 +199,7 @@ RECIPE {
 
 --mk04--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grod-mk04",
     categories = {"grod"},
@@ -227,7 +227,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("grod-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grod-mk04-breeder",
     categories = {"grod"},
@@ -255,10 +255,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-grod",
-    order = "e-breeder-mk04"
-}:add_unlock("grod-mk04"):add_ingredient {type = "item", name = "urea", amount = 10}
+    order = "e-breeder-mk04",
+}:add_unlock("grod-mk04"):add_ingredient{type = "item", name = "urea", amount = 10}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grod-seeds-mk04-breeder",
     categories = {"grod"},
@@ -274,7 +274,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("grod-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "grod-seeds-mk04-soaker",
     categories = {"chemistry"},

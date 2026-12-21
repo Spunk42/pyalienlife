@@ -4,7 +4,7 @@
 
 --mk02--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-mk02",
     categories = {"guar"},
@@ -31,7 +31,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("guar-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-mk02-breeder",
     categories = {"guar"},
@@ -56,10 +56,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-guar",
-    order = "e-breeder-mk02"
+    order = "e-breeder-mk02",
 }:add_unlock("guar-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-seeds-mk02-breeder",
     categories = {"nursery"},
@@ -70,7 +70,7 @@ RECIPE {
     },
     results = {
         {type = "item", name = "guar-seeds-mk02", amount = 2},
-        {type = "item", name = "guar-seeds-mk02", amount = 1, independent_probability = 0.6}
+        {type = "item", name = "guar-seeds-mk02", amount = 1, independent_probability = 0.6},
     },
     main_product = "guar-seeds-mk02",
     icons =
@@ -85,7 +85,7 @@ RECIPE {
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-mk03",
     categories = {"guar"},
@@ -113,7 +113,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("guar-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-mk03-breeder",
     categories = {"guar"},
@@ -138,10 +138,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-guar",
-    order = "e-breeder-mk03"
-}:add_unlock("guar-mk03"):add_ingredient {type = "fluid", name = "raw-ralesia-extract", amount = 100, fluidbox_index = 1}
+    order = "e-breeder-mk03",
+}:add_unlock("guar-mk03"):add_ingredient{type = "fluid", name = "raw-ralesia-extract", amount = 100, fluidbox_index = 1}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-seeds-mk03-breeder",
     categories = {"nursery"},
@@ -152,7 +152,7 @@ RECIPE {
     },
     results = {
         {type = "item", name = "guar-seeds-mk03", amount = 2},
-        {type = "item", name = "guar-seeds-mk03", amount = 1, independent_probability = 0.5}
+        {type = "item", name = "guar-seeds-mk03", amount = 1, independent_probability = 0.5},
     },
     main_product = "guar-seeds-mk03",
     icons =
@@ -165,7 +165,7 @@ RECIPE {
 
 --mk04--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-mk04",
     categories = {"guar"},
@@ -193,7 +193,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("guar-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-mk04-breeder",
     categories = {"guar"},
@@ -220,10 +220,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-guar",
-    order = "e-breeder-mk04"
-}:add_unlock("guar-mk04"):add_ingredient {type = "fluid", name = "raw-ralesia-extract", amount = 100, fluidbox_index = 1}
+    order = "e-breeder-mk04",
+}:add_unlock("guar-mk04"):add_ingredient{type = "fluid", name = "raw-ralesia-extract", amount = 100, fluidbox_index = 1}
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-seeds-mk04-breeder",
     categories = {"nursery"},
@@ -234,7 +234,7 @@ RECIPE {
     },
     results = {
         {type = "item", name = "guar-seeds-mk04", amount = 2},
-        {type = "item", name = "guar-seeds-mk04", amount = 1, independent_probability = 0.4}
+        {type = "item", name = "guar-seeds-mk04", amount = 1, independent_probability = 0.4},
     },
     main_product = "guar-seeds-mk04",
     icons =

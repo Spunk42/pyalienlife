@@ -4,7 +4,7 @@
 
 --mk02--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-mk02",
     categories = {"navens"},
@@ -31,7 +31,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("navens-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-mk02-breeder",
     categories = {"navens"},
@@ -56,10 +56,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-navens",
-    order = "e-breeder-mk02"
+    order = "e-breeder-mk02",
 }:add_unlock("navens-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-spore-mk02",
     categories = {"spore"},
@@ -77,7 +77,7 @@ RECIPE {
 --mk03--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-mk03",
     categories = {"navens"},
@@ -105,7 +105,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("navens-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-mk03-breeder",
     categories = {"navens"},
@@ -130,10 +130,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-navens",
-    order = "e-breeder-mk03"
+    order = "e-breeder-mk03",
 }:add_unlock("navens-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-spore-mk03",
     categories = {"spore"},
@@ -151,7 +151,7 @@ RECIPE {
 --mk04--
 --WIP--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-mk04",
     categories = {"navens"},
@@ -179,7 +179,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("navens-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-mk04-breeder",
     categories = {"navens"},
@@ -203,10 +203,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-navens",
-    order = "e-breeder-mk04"
-}:add_unlock("navens-mk04"):add_ingredient {type = "item", name = "urea", amount = 25}:replace_ingredient("bacteria-1", "bacteria-2")
+    order = "e-breeder-mk04",
+}:add_unlock("navens-mk04"):add_ingredient{type = "item", name = "urea", amount = 25}:replace_ingredient("bacteria-1", "bacteria-2")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "navens-spore-mk04",
     categories = {"spore"},

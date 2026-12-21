@@ -4,7 +4,7 @@
 
 --mk02--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-fruit-gmo-mk02",
     categories = {"yotoi"},
@@ -31,7 +31,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("yotoi-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-seeds-mk02",
     categories = {"nursery"},
@@ -54,7 +54,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("yotoi-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-mk02",
     categories = {"yotoi"},
@@ -78,7 +78,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("yotoi-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-fruit-mk02",
     categories = {"nursery"},
@@ -100,12 +100,12 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-yotoi-fruit",
-    order = "c-fruit-mk02"
+    order = "c-fruit-mk02",
 }:add_unlock("yotoi-mk02")
 
 --mk03--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-fruit-gmo-mk03",
     categories = {"yotoi"},
@@ -131,7 +131,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("yotoi-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-seeds-mk03",
     categories = {"nursery"},
@@ -154,7 +154,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("yotoi-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-mk03",
     categories = {"yotoi"},
@@ -179,7 +179,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("yotoi-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-fruit-mk03",
     categories = {"nursery"},
@@ -201,12 +201,12 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-yotoi-fruit",
-    order = "c-fruit-mk03"
+    order = "c-fruit-mk03",
 }:add_unlock("yotoi-mk03")
 
 --mk04--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-fruit-gmo-mk04",
     categories = {"yotoi"},
@@ -233,7 +233,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("yotoi-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-seeds-mk04",
     categories = {"nursery"},
@@ -256,7 +256,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("yotoi-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-mk04",
     categories = {"yotoi"},
@@ -283,7 +283,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("yotoi-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yotoi-fruit-mk04",
     categories = {"nursery"},
@@ -305,5 +305,5 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-yotoi-fruit",
-    order = "c-fruit-mk04"
+    order = "c-fruit-mk04",
 }:add_unlock("yotoi-mk04")

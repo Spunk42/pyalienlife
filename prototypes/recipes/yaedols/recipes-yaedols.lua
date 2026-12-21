@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedols-sample",
     categories = {"nursery"},
@@ -27,7 +27,7 @@ RECIPE {
     order = "a-sample",
 }:add_unlock("yaedols")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedols-codex",
     categories = {"crafting"},
@@ -43,7 +43,7 @@ RECIPE {
     },
 }:add_unlock("yaedols")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "yaedols-spores",
     categories = {"spore"},

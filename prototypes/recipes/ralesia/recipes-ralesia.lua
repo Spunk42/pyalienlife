@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ralesia-sample",
     categories = {"nursery"},
@@ -25,7 +25,7 @@ RECIPE {
     order = "a-sample",
 }:add_unlock("ralesia")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "ralesia-codex",
     categories = {"crafting"},
@@ -42,7 +42,7 @@ RECIPE {
     },
 }:add_unlock("ralesia")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-flower-sample",
     categories = {"data-array"},
@@ -58,7 +58,7 @@ RECIPE {
     },
 }:add_unlock("ralesia")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "replicator-ralesia",
     categories = {"advanced-crafting"},
@@ -76,4 +76,4 @@ RECIPE {
     results = {
         {type = "item", name = "replicator-ralesia", amount = 1},
     },
-}:add_unlock("mega-farm-ralesia"):add_ingredient {type = "item", name = "nems", amount = 10}:add_ingredient {type = "item", name = "carbon-nanotube", amount = 10}
+}:add_unlock("mega-farm-ralesia"):add_ingredient{type = "item", name = "nems", amount = 10}:add_ingredient{type = "item", name = "carbon-nanotube", amount = 10}

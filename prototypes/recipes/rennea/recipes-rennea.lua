@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rennea-sample",
     categories = {"nursery"},
@@ -26,7 +26,7 @@ RECIPE {
     order = "a-sample",
 }:add_unlock("rennea")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rennea-codex",
     categories = {"crafting"},
@@ -43,7 +43,7 @@ RECIPE {
     },
 }:add_unlock("rennea")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-sunflower-sample",
     categories = {"data-array"},
@@ -63,7 +63,7 @@ RECIPE {
 
 -----SEEDS----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "rennea-seeds",
     categories = {"nursery"},
@@ -73,14 +73,14 @@ RECIPE {
         {type = "item", name = "rennea", amount = 4},
     },
     results = {
-        {type = "item", name = "rennea-seeds", amount = 7}
+        {type = "item", name = "rennea-seeds", amount = 7},
     },
     subgroup = "py-alienlife-rennea",
     order = "c-aa-seeds",
 }:add_unlock("rennea")
 
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "replicator-rennea",
     categories = {"advanced-crafting"},
@@ -99,4 +99,4 @@ RECIPE {
     results = {
         {type = "item", name = "replicator-rennea", amount = 1},
     },
-}:add_unlock("mega-farm-rennea"):add_ingredient {type = "item", name = "nems", amount = 10}:add_ingredient {type = "item", name = "carbon-nanotube", amount = 10}
+}:add_unlock("mega-farm-rennea"):add_ingredient{type = "item", name = "nems", amount = 10}:add_ingredient{type = "item", name = "carbon-nanotube", amount = 10}

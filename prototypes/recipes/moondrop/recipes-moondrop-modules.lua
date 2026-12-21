@@ -4,7 +4,7 @@
 
 --mk02--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moondrop-mk02",
     categories = {"moon"},
@@ -32,7 +32,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("moondrop-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moondrop-mk02-breeder",
     categories = {"moon"},
@@ -56,10 +56,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-moon",
-    order = "e-breeder-mk02"
+    order = "e-breeder-mk02",
 }:add_unlock("moondrop-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moondrop-seeds-mk02",
     categories = {"nursery"},
@@ -69,7 +69,7 @@ RECIPE {
         {type = "item", name = "moondrop-mk02", amount = 4, ignored_by_stats = 2},
     },
     results = {
-        {type = "item", name = "moondrop-mk02",       amount = 2, ignored_by_stats = 2, ignored_by_productivity = 2},
+        {type = "item", name = "moondrop-mk02",       amount = 2, ignored_by_stats = 2,         ignored_by_productivity = 2},
         {type = "item", name = "moondrop-seeds-mk02", amount = 2},
         {type = "item", name = "moondrop-seeds-mk02", amount = 2, independent_probability = 0.5},
         {type = "item", name = "moondrop",            amount = 2, independent_probability = 0.5},
@@ -80,7 +80,7 @@ RECIPE {
 
 --mk03--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moondrop-mk03",
     categories = {"moon"},
@@ -109,7 +109,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("moondrop-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moondrop-mk03-breeder",
     categories = {"moon"},
@@ -134,10 +134,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-moon",
-    order = "e-breeder-mk03"
+    order = "e-breeder-mk03",
 }:add_unlock("moondrop-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moondrop-seeds-mk03",
     categories = {"nursery"},
@@ -147,7 +147,7 @@ RECIPE {
         {type = "item", name = "moondrop-mk03", amount = 4, ignored_by_stats = 2},
     },
     results = {
-        {type = "item", name = "moondrop-mk03",       amount = 2, ignored_by_stats = 2, ignored_by_productivity = 2},
+        {type = "item", name = "moondrop-mk03",       amount = 2, ignored_by_stats = 2,         ignored_by_productivity = 2},
         {type = "item", name = "moondrop-seeds-mk03", amount = 2},
         {type = "item", name = "moondrop-seeds-mk03", amount = 1, independent_probability = 0.5},
         {type = "item", name = "moondrop-mk02",       amount = 2, independent_probability = 0.5},
@@ -158,7 +158,7 @@ RECIPE {
 
 --mk04--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moondrop-mk04",
     categories = {"moon"},
@@ -187,7 +187,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("moondrop-mk05")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moondrop-mk04-breeder",
     categories = {"moon"},
@@ -212,10 +212,10 @@ RECIPE {
     },
     icon_size = 64,
     subgroup = "py-alienlife-moon",
-    order = "e-breeder-mk04"
+    order = "e-breeder-mk04",
 }:add_unlock("moondrop-mk05")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "moondrop-seeds-mk04",
     categories = {"nursery"},
@@ -225,7 +225,7 @@ RECIPE {
         {type = "item", name = "moondrop-mk04", amount = 4, ignored_by_stats = 2},
     },
     results = {
-        {type = "item", name = "moondrop-mk04",       amount = 2, ignored_by_stats = 2, ignored_by_productivity = 2},
+        {type = "item", name = "moondrop-mk04",       amount = 2, ignored_by_stats = 2,          ignored_by_productivity = 2},
         {type = "item", name = "moondrop-seeds-mk04", amount = 2},
         {type = "item", name = "moondrop-seeds-mk04", amount = 1, independent_probability = 0.25},
         {type = "item", name = "moondrop-mk03",       amount = 2, independent_probability = 0.5},

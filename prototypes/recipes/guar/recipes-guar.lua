@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-sample",
     categories = {"nursery"},
@@ -31,7 +31,7 @@ RECIPE {
 
 -----SEEDS----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "guar-seeds",
     categories = {"nursery"},
@@ -41,6 +41,6 @@ RECIPE {
         {type = "item", name = "guar", amount = 2},
     },
     results = {
-        {type = "item", name = "guar-seeds", amount = 8}
+        {type = "item", name = "guar-seeds", amount = 8},
     },
 }:add_unlock("guar")

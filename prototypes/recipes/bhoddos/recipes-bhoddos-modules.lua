@@ -5,7 +5,7 @@
 --mk02--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-spore-mk02",
     categories = {"bhoddos"},
@@ -20,7 +20,7 @@ RECIPE {
     },
     results = {
         {type = "item", name = "bhoddos-spore-mk02", amount = 1, independent_probability = 0.005},
-        {type = "item", name = "bhoddos-spore",      amount = 5, independent_probability = 0.8}
+        {type = "item", name = "bhoddos-spore",      amount = 5, independent_probability = 0.8},
     },
     main_product = "bhoddos-spore-mk02",
     icons =
@@ -32,7 +32,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("bhoddos-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-mk02",
     categories = {"bhoddos"},
@@ -46,7 +46,7 @@ RECIPE {
         {type = "fluid", name = "water",               amount = 1000},
     },
     results = {
-        {type = "item", name = "bhoddos-mk02", amount = 1}
+        {type = "item", name = "bhoddos-mk02", amount = 1},
     },
     --main_product = "bhoddos-mk02",
     icons =
@@ -58,7 +58,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("bhoddos-mk02")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-spore-mk02-breeding",
     categories = {"bhoddos"},
@@ -85,7 +85,7 @@ RECIPE {
 --mk03--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-spore-mk03",
     categories = {"bhoddos"},
@@ -101,7 +101,7 @@ RECIPE {
     },
     results = {
         {type = "item", name = "bhoddos-spore-mk03", amount = 1, independent_probability = 0.005},
-        {type = "item", name = "bhoddos-spore-mk02", amount = 5, independent_probability = 0.8}
+        {type = "item", name = "bhoddos-spore-mk02", amount = 5, independent_probability = 0.8},
     },
     main_product = "bhoddos-spore-mk03",
     icons =
@@ -113,7 +113,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("bhoddos-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-mk03",
     categories = {"bhoddos"},
@@ -127,7 +127,7 @@ RECIPE {
         {type = "fluid", name = "water",               amount = 1000},
     },
     results = {
-        {type = "item", name = "bhoddos-mk03", amount = 1}
+        {type = "item", name = "bhoddos-mk03", amount = 1},
     },
     --main_product = "bhoddos-mk02",
     icons =
@@ -139,7 +139,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("bhoddos-mk03")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-spore-mk03-breeding",
     categories = {"bhoddos"},
@@ -166,7 +166,7 @@ RECIPE {
 --mk04--
 --DONE--
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-spore-mk04",
     categories = {"bhoddos"},
@@ -182,7 +182,7 @@ RECIPE {
     },
     results = {
         {type = "item", name = "bhoddos-spore-mk04", amount = 1, independent_probability = 0.005},
-        {type = "item", name = "bhoddos-spore-mk03", amount = 5, independent_probability = 0.8}
+        {type = "item", name = "bhoddos-spore-mk03", amount = 5, independent_probability = 0.8},
     },
     main_product = "bhoddos-spore-mk04",
     icons =
@@ -194,7 +194,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("bhoddos-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-mk04",
     categories = {"bhoddos"},
@@ -208,7 +208,7 @@ RECIPE {
         {type = "fluid", name = "water",               amount = 1000},
     },
     results = {
-        {type = "item", name = "bhoddos-mk04", amount = 1}
+        {type = "item", name = "bhoddos-mk04", amount = 1},
     },
     --main_product = "bhoddos-mk02",
     icons =
@@ -220,7 +220,7 @@ RECIPE {
     icon_size = 64,
 }:add_unlock("bhoddos-mk04")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-spore-mk04-breeding",
     categories = {"bhoddos"},

@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cridren-sample",
     categories = {"nursery"},
@@ -21,10 +21,10 @@ RECIPE {
     },
     icons = py.composite_icon("cridren", "cridren-codex"),
     subgroup = "py-alienlife-cridren",
-    order = "a-sample"
+    order = "a-sample",
 }:add_unlock("cridren")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cridren-codex",
     categories = {"crafting"},
@@ -40,7 +40,7 @@ RECIPE {
     },
 }:add_unlock("cridren")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "earth-venus-fly-sample",
     categories = {"data-array"},
@@ -58,7 +58,7 @@ RECIPE {
 
 -----SEEDS----
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "cridren-seeds",
     categories = {"nursery"},
@@ -68,6 +68,6 @@ RECIPE {
         {type = "item", name = "cridren", amount = 1},
     },
     results = {
-        {type = "item", name = "cridren-seeds", amount = 2}
+        {type = "item", name = "cridren-seeds", amount = 2},
     },
 }:add_unlock("cridren")

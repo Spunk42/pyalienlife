@@ -2,7 +2,7 @@
 
 
 ----first----
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-sample",
     categories = {"nursery"},
@@ -27,7 +27,7 @@ RECIPE {
     order = "a-sample",
 }:add_unlock("bhoddos")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-codex",
     categories = {"crafting"},
@@ -44,7 +44,7 @@ RECIPE {
     },
 }:add_unlock("bhoddos")
 
-RECIPE {
+RECIPE{
     type = "recipe",
     name = "bhoddos-spore",
     categories = {"spore"},
@@ -70,7 +70,8 @@ RECIPE {
         {type = 'item', name = 'bhoddos-spore', amount = 1, independent_probability = 0.6},
     },
 }:add_unlock("microfilters")
-]] --
+]]
+--
 -- RECIPE {
 --     type = "recipe",
 --     name = "bhoddos-spore-3",
