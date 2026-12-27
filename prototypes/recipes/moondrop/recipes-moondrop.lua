@@ -19,7 +19,9 @@ RECIPE {
     results = {
         {type = "item", name = "moondrop", amount = 4},
     },
-    icons = py.composite_icon("moondrop", "moondrop-codex")
+    icons = py.composite_icon("moondrop", "moondrop-codex"),
+    subgroup = "py-alienlife-moon",
+    order = "a-sample",
 }:add_unlock("moondrop")
 
 RECIPE {
