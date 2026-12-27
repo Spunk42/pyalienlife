@@ -1,0 +1,2514 @@
+---------------------------------------------------------------------------------------------------
+Version: 3.1.9
+Date: 2026-11-16
+  Changes:
+    - Moved Smart Farm crops to mod-data
+    - Removed smart farm landfilling (yes, that was a feature)
+    - Added extra count fraction to smart farm resource yield calculations
+    - Moved farming buildings to mod-data
+    - Improved Recipes for extracting blood now properly indicate which blood shall be extracted.
+    - Made biofluid, caravan, digosaurus and ocula units tall
+    - Fixed 3.0.57 migration for old saves
+    - Fixed that bhoddos TURD was locked behind Efficiency Modules 2 for no reason. Resolves https://github.com/pyanodon/pybugreports/issues/1634
+    - Fixed Ocula delivery logic for multi-stack requests (thanks, novaakropola!)
+    - Fixed guar gum mk03 missing -100% base speed. Resolves https://github.com/pyanodon/pybugreports/issues/1637
+    - Fixed TURD real speed not being localized
+    - Updated RU locale (thanks, Astorin!)
+    - Fixed loading on Factorio 2.1.25
+---------------------------------------------------------------------------------------------------
+Version: 3.1.8
+Date: 2026-10-06
+  Changes:
+    - Fixed relative caravan GUI (i.e. on depots) needing horizontal scroll
+    - Fixed crash when players with low luck delete a farm
+    - Fixed TURD productivity not applying to all recipes. Resolves https://github.com/pyanodon/pybugreports/issues/1585, resolves https://github.com/pyanodon/pybugreports/issues/1579, resolves https://github.com/pyanodon/pybugreports/issues/1558, resolves https://github.com/pyanodon/pybugreports/issues/1534
+    - Updated German locale (thanks, Spunk42!)
+    - Fixed Oviduct Bombardment TURD returning an extra barrel. Resolves https://github.com/pyanodon/pybugreports/issues/1589
+---------------------------------------------------------------------------------------------------
+Version: 3.1.7
+Date: 2026-09-22
+  Changes:
+    - Adjusted caravan name label text width to better fill the caravan manager UI
+    - Fixed that TURD recipe replacement and TURD recipe descriptions were not colored and missing the TURD icon
+    - Changed to ItemPrototype.fuel_categories
+---------------------------------------------------------------------------------------------------
+Version: 3.1.6
+Date: 2026-09-16
+  Changes:
+    - Fixed that the reproductive complex did not have the right recipe speed scaling
+    - Allow harvesters to be placed without resources under them. Resolves https://github.com/pyanodon/pybugreports/issues/1557
+    - Fixed that some sample recipes did not allow productivity. Resolves https://github.com/pyanodon/pybugreports/issues/1558
+    - Fixed a crash when building biofluid entities. Resolves https://github.com/pyanodon/pybugreports/issues/1539
+    - Fixed that aerial fluid caravans did not show their inventory in the tooltip in the caravan manager. Resolves https://github.com/pyanodon/pybugreports/issues/1502
+    - Fixed other logical discrepancies between aerial and ground fluid caravans
+    - Fixed crash copying caravan interrupts. Resolves https://github.com/pyanodon/pybugreports/issues/1561
+    - Fixed crash from left-over slider when closing caravan edit interrupt UI. Resolves https://github.com/pyanodon/pybugreports/issues/1487
+---------------------------------------------------------------------------------------------------
+Version: 3.1.5
+Date: 2026-08-29
+  Changes:
+    - Updated autotech caches so tech tree fixes from 3.1.3 now apply
+    - Fixed digosaurs being stuck idle due to missing migration (thanks, JeromeJ!)
+---------------------------------------------------------------------------------------------------
+Version: 3.1.4
+Date: 2026-08-28
+  Changes:
+    - Fixed crash with latest Factory Planner (thanks, Claude (human)!)
+---------------------------------------------------------------------------------------------------
+Version: 3.1.3
+Date: 2026-08-28
+  Changes:
+    - Fixed crash setting recipe on a non-empty reproductive complex. Resolves https://github.com/pyanodon/pybugreports/issues/1521
+    - Changed digosaurus remote interfaces to use pyanodons mod data
+    - Updated digosaurus custom prototype structure
+    - Added annotations to digosaurus scripts and prototypes
+    - Changed farming remote interfaces to use pyanodons mod data
+    - Added annotations to farming scripts and prototypes
+    - Changed custom recipe UI to use pyanodons mod data
+    - Localized a global variable in the caravan copy interrupt script. Resolves https://github.com/pyanodon/pybugreports/issues/1536
+    - Added a remote interface to allow factory planner to get updates when TURD selections are updated. Thanks Therenas!
+    - Fixed that mount braking force was 60x too powerful
+    - Fixed misaligned pipe connection graphics. Resolves https://github.com/pyanodon/pybugreports/issues/1540
+    - Fixed that clicking on a fluid caravan outpost would not show relevant fluid caravans. Resolves https://github.com/pyanodon/pybugreports/issues/1541
+    - Fixed that compost plant fluidbox was too small for some recipes. Resolves https://github.com/pyanodon/pybugreports/issues/1553
+    - Fixed that Fish Stage 1 did not require Composting to be researched. Resolves https://github.com/pyanodon/pybugreports/issues/1491
+    - Fixed that Composting did not require Py Science Pack 1 to be researched. Resolves https://github.com/pyanodon/pybugreports/issues/1402
+---------------------------------------------------------------------------------------------------
+Version: 3.1.2
+Date: 2026-07-09
+  Changes:
+    - Restored mirroring for buildings
+---------------------------------------------------------------------------------------------------
+Version: 3.1.1
+Date: 2026-07-08
+  Changes:
+    - Fixed some TURD modules not being usable on all recipes
+    - Fixed missing biomass combustion recipes
+---------------------------------------------------------------------------------------------------
+Version: 3.1.0
+Date: 2026-07-07
+  Breaking Changes:
+    - Change fluid output positions of tuuphra-platation-mk02/mk03/mk04 to be the same position as mk01
+    - Fixed certain phytomining recipes taking muddy sludge instead of tailings. Resolves https://github.com/pyanodon/pybugreports/issues/1242
+    - Fixed that creature chamber fluid inputs were inconsistent between recipes. Resolves https://github.com/pyanodon/pybugreports/issues/1309
+  Changes:
+    - Updated to Factorio 2.1
+    - Removed unnecessary prototype values to clear up the log
+    - Updated vector_to_place_result so items shouldn't drop on the floor. Resolves https://github.com/pyanodon/pybugreports/issues/1486
+    - Updated Reproductive Complex icons positioning, similar to what it was in 1.1
+    - Updated icon layering standardization. Main 'modifier' will appear in the top left, secondary will appear in the bottom left.
+    - Fixed that most bioprinting recipes did not have icon overlays. Resolves https://github.com/pyanodon/pybugreports/issues/1241
+    - Added codex icons to fauna bootstrapping recipes. Resolves https://github.com/pyanodon/pybugreports/issues/1177
+    - Updated AlienLife buildings to use a custom minimum speed of -99.99%, default speed of -99.99%, and removed scripting to detect and disable farms without modules
+    - AlienLife buildings now generate persistent alerts when modules are missing
+    - Fixed that many buildings did not have certain pipe covers rendered
+    - Fixed that moss recipe icons were inconsistent. Resolves https://github.com/pyanodon/pybugreports/issues/1353
+    - Readded slaughterhouse UI (again)
+    - Fixed a crash when changing the recipe on a smart farm connected to a wire. Resolves https://github.com/pyanodon/pybugreports/issues/1464
+    - Fixed a crash when interacting with the caravan UI. Resolves https://github.com/pyanodon/pybugreports/issues/1465
+    - Reduced most fluidbox sizes from 1000 to 100
+    - Buffed fluid mining drill range from 7x7 on all tiers to 7x7, 9x9, 11x11, 13x13
+    - Fixed using pipette on nexelit to pick digosaurus dig sites
+    - Added the following entities to be hidden when visibility of tall entities is toggled: bioport, bioprinter, compost plant, gene lab, moss farm, research center, spore collector, vatbrain, xeno pen, zungror lair
+    - RU locale update (thanks, Astorin!)
+---------------------------------------------------------------------------------------------------
+Version: 3.0.67
+Date: 2026-05-27
+  Changes:
+    - Fixed that ocula placed in-world would not have an associated inventory created. Resolves https://github.com/pyanodon/pybugreports/issues/1473
+    - Added "duplicate interrupt" button to caravan GUI (thanks, Kamayana!)
+    - Capped precision on fluid tooltip for itemized caravans
+    - Fixed crash searching caravan interrupts with [ or ]. Resolves https://github.com/pyanodon/pybugreports/issues/1478
+---------------------------------------------------------------------------------------------------
+Version: 3.0.66
+Date: 2026-05-27
+  Changes:
+    - Fixed that caravans would not properly transfer items with attached data. Resolves https://github.com/pyanodon/pybugreports/issues/1455
+    - Fixed that ocula would always deliver a full stack of items, regardless of how many were requested. Resolves https://github.com/pyanodon/pybugreports/issues/1471
+    - Fixed a crash when migrating ocula inventories. Resolves https://github.com/pyanodon/pybugreports/issues/1466
+---------------------------------------------------------------------------------------------------
+Version: 3.0.65
+Date: 2026-05-15
+  Changes:
+    - Reverted unstable slaughterhouse GUI
+---------------------------------------------------------------------------------------------------
+Version: 3.0.64
+Date: 2026-05-15
+  Changes:
+    - Biofluid networks now support provider priority
+    - Changes around the locations of alienlife items to be more sensical
+    - Fixed failure migrating certain fluid caravan interrupts
+    - Fixed pipette food selection on caravan food slots having incorrect priority
+    - Fixed a crash with oculae attempting to index a player without a physical character. Resolves https://github.com/pyanodon/pybugreports/issues/1425
+    - Fixed ocula not being able to deliver complex item types. Resolves https://github.com/pyanodon/pybugreports/issues/1376
+    - Fixed mutagenic infusion dumping items on ground when going to/from ulric man. Resolves https://github.com/pyanodon/pybugreports/issues/1314
+    - Removed extra mutagenic infusion inventory indices, because you can only use it in the character controller anyway
+    - Fixed a crash when indexing non-items in the player logistics requests. Resolves https://github.com/pyanodon/pybugreports/issues/1414
+    - Fixed a crash with caravan interrupt notifications between save loads. Resolves https://github.com/pyanodon/pybugreports/issues/1440
+    - Updated Russian locale courtesy of @Astorin
+    - Fixed that wyrmholes would leave behind invisible lamps with collisions
+    - Fixed that caravans would crash when triggering an interrupt on an newly empty schedule within one update cycle. Resolves https://github.com/pyanodon/pybugreports/issues/1267
+    - Returned the custom recipe selector UI for the slaughterhouse, reproductive complex, and smart farm. Can be disabled in the mod settings.
+    - Fixed that biofluid networks were not properly migrated to support priorities
+---------------------------------------------------------------------------------------------------
+Version: 3.0.63
+Date: 2026-03-28
+  Changes:
+    - Clarified the descriptions for the fastwood forestry TURD path 2 and 3
+    - Fixed arqad queen production statistics issues
+    - Removed productivity watermark from botanical nursery recipes. Resolves https://github.com/pyanodon/pybugreports/issues/1360
+    - Allowed sea sponges mk02+ from sea sponge sprouts mk02+ to accept productivity. Resolves https://github.com/pyanodon/pybugreports/issues/1335
+    - Fixed cadaveric arum smart farm recipe 2 being the same as recipe 3. Resolves https://github.com/pyanodon/pybugreports/issues/1358
+    - Switched smart farm autolaunch hotfix to proper runtime API call introduced in 2.0.73
+    - Fixed smart farms not working with most plants on new saves
+    - Removed part of the smart farm remote API due to engine constraints
+    - Fixed parts of the caravan interrupt GUI being hidden if too many conditions or targets were added. Resolves https://github.com/pyanodon/pybugreports/issues/1325
+    - Fixed composter not showing working animation when working. Resolves https://github.com/pyanodon/pybugreports/issues/1257
+    - Fixed cytostatics 2 not accepting productivity. Resolves https://github.com/pyanodon/pybugreports/issues/1393
+    - Removed the period from smart farm package technology locales
+    - Added flying fluid caravans (thanks, FreezingSnail!)
+    - Added "fill until" and "empty until" fluid caravan actions (thanks, charleycrissman!)
+    - Improved wyrmhole performance when scaling. Resolves https://github.com/pyanodon/pybugreports/issues/1404
+    - Fixed poor recipe icon placement for smart farms. Resolves https://github.com/pyanodon/pybugreports/issues/1387
+    - Fixed rendering icons being inconsistent. Resolves https://github.com/pyanodon/pybugreports/issues/1080
+    - Updated specialized rendering icons to reflect normal rendering icon
+---------------------------------------------------------------------------------------------------
+Version: 3.0.62
+Date: 2026-01-05
+  Changes:
+    - Added actually correct Dutch locale files. Resolves https://github.com/pyanodon/pybugreports/issues/1305
+    - Fix smart farms not working after a reload. Resolves https://github.com/pyanodon/pybugreports/issues/1346
+---------------------------------------------------------------------------------------------------
+Version: 3.0.61
+Date: 2025-12-28
+  Changes:
+    - New cottongut stud icons
+    - Removed mk01 indicator from sawblade and cottongut stud
+    - Added Spanish locale courtesy of @Ruby-Nova
+    - Added German locale courtesy of Spunk42
+    - Fixed smart farm recipes being out of order
+    - Fixed module icon rendering order resulting in weird shadows. Resolves https://github.com/pyanodon/pybugreports/issues/1285
+    - Added checks to ensure smart farms auto-launch (thanks, skofisk!). Resolves https://github.com/pyanodon/pybugreports/issues/817
+    - Fixed certain recipes missing layered icons. Resolves https://github.com/pyanodon/pybugreports/issues/1268
+    - Fixed Starch MK01, Molecular Decohesion MK01, and Creature Chamber TURD being locked behind Domestication MK01. Resolves https://github.com/pyanodon/pybugreports/issues/1289#issuecomment-3610942618
+    - Re-added research cost halving when entering a new tier before Py4
+  Scripting:
+    - Exposed TURD selections, modules, and machine replacements via remote interface functions (get_turd_selections, get_turd_selection, get_unlocked_modules, get_unlocked_module, get_machine_replacements, get_tech_upgrades, get_tech_upgrade, get_not_selected_constant)
+    - Expose digosaurus mining categories via remote interface functions (add_mining_category, remove_mining_category)
+    - Expose digosaurus food via remote interface functions (add_food, remove_food)
+    - Exposed smart farm silo scripting via remote interface function add_rocket_silo
+    - Exposed smart farm launch scripting via remote interface function add_launch_products
+---------------------------------------------------------------------------------------------------
+Version: 3.0.60
+Date: 2025-11-02
+  Changes:
+    - Fixed typo in Dig-o-saurus locale. Resolves https://github.com/pyanodon/pybugreports/issues/1233
+    - Caravans: warnings now respect "Enable Warning Icon Blinking" setting
+    - Caravans: fixed desync from accidental global variable
+    - Caravans: fixed "destination removed" warning
+    - Caravans: fixed constant UI refreshes when destination is invalid
+    - Caravans: add setting for camera return behavior
+    - Caravans: sorted conditions more logically
+    - Caravans: allow pipette to select food from empty food slots
+    - Caravans: fixed crash with item interrupt conditions on fluid caravans
+    - Caravans: adding an interrupt no longer opens the edit dialog
+    - Fixed some techs having a too-fast cycle time
+    - Increased the output fluidbox size of all buildings from 100->1000. Allows fluid transfer at even higher rates before hitting engine limitations. Resolves https://github.com/pyanodon/pybugreports/issues/1203
+    - Fixed all techs added by "enable all feature flags" not being seen by autotech.
+    - Fixed some issues with incorrectly replacing ghosts of T.U.R.D. buildings. Fixes https://github.com/pyanodon/pybugreports/issues/1212
+    - Fixed an issue with simik den localization. Fixes https://github.com/pyanodon/pybugreports/issues/1217
+    - Added keyboard shortcuts for quickly opening the T.U.R.D. codex page and the Caravan manager.
+    - Enhanced caravan number input to handle MathExp and large numbers better.
+    - Hide some unused urea and lard recipes from factoriopedia
+---------------------------------------------------------------------------------------------------
+Version: 3.0.59
+Date: 2025-09-15
+  Changes:
+    - Fixed infinite research progress for worker robots speed getting reset.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.58
+Date: 2025-09-15
+  Changes:
+    - Remade tech tree with autotech 2.0. Science pack cost comparasion:
+    - automation: n/a -> trigger
+    - py1: 100 -> 100
+    - logi: 360 -> 300
+    - py2: 1300 -> 800
+    - chem: 2000 -> 1400
+    - py3: 2250 -> 1750
+    - prod: 1750 -> 2250
+    - py4: 2250 -> 3000
+    - utility: 1500 -> 3300
+    - space: 1000 -> 3600
+    - phyrric: 3000 -> 8000
+    - Caravans: allow copy-paste between different types (regular, flying, fluid).
+    - Caravans: made edit interrupt GUI wider
+    - Caravans: fixed condition item_count being nil sometimes
+    - Caravans: reduced default zoom for preview pane
+    - Caravans: fixed that interrupts could be renamed to "" (empty string)
+    - Caravans: clarified condition names
+    - Caravans: fixed fuel being deleted when right-clicked with a different fuel in cursor
+    - Caravans: fixed being able to put anything in fluid caravan fuel slots
+    - Caravans: restores controller type, camera position, and zoom when using/dropping the carrot
+    - Caravans: added hint for re-assigning interrupt target via right-click
+    - Caravans: fixed that interrupts without actions would cancel other interrupts below it
+    - Caravans: added label showing how many caravans use the edited interrupt
+    - Caravans: removed hard-coded strings to allow for translation
+    - Caravans: fixed Caravan Manager drawing the background over the "no caravans" warning
+    - Caravans: added "outpost fluid count" condition
+    - Caravans: made editing interrupts multiplayer safe
+    - Caravans: fixed that re-assigning an active schedule would result in its actions completing remotely on the new target
+    - Caravans: fixed that caravans wouldn't continue to the next destination after reaching one with no actions
+    - Caravans: fixed wait times of 0 lasting forever
+    - Caravans: fixed crash when opening caravan GUI from a controller with no inventory (e.g. editor's map view)
+    - Caravans: added delete button to edit interrupt GUI
+    - Caravans: allow ctrl+clicking up/down arrows to send to top or bottom of schedule
+    - Phagnot food recipe unlocked via Healthy rumination TURD now accepts productivity
+    - Added Dutch locale
+    - Fixed that building a T.U.R.D. building also placed an item on the ground inside the hitbox
+    - Removed `simik-food-01a` and `simik-food-02a` unused recipes.
+    - The first level of TURD respect infinite technology now depends on fawogae turd instead of ulric turd.
+    - Added circuit connections to biocranes.
+    - Enabled fast replace and upgrade planner for biocranes.
+    - Added new tier of worker robots speed. Resolves https://github.com/pyanodon/pybugreports/issues/608
+---------------------------------------------------------------------------------------------------
+Version: 3.0.57
+Date: 2025-08-23
+  Changes:
+    - Made seaweed float (around)
+    - When selecting view on map with an outpost selected, the map view now centers on the outpost rather than the caravan. Resolves https://github.com/pyanodon/pybugreports/issues/1170
+    - Reduce actual vatbrain radius by one tile match visible vatbrain radius. See https://github.com/pyanodon/pybugreports/issues/1062
+    - Fix actual vatbrain radius being offset by one tile to the east and south. See https://github.com/pyanodon/pybugreports/issues/1062
+    - Caravans: when selecting view on map with an outpost selected, the map view now centers on the outpost rather than the caravan. Resolves https://github.com/pyanodon/pybugreports/issues/1170
+    - Caravans: fixed that ESC/E wouldn't close a caravan menu when opened from a caravan outpost.
+    - Caravans: fixed scroll pane overlapping buttons in outpost's caravan view
+    - Caravans: allow re-assigning destinations via right-click
+    - Caravans: remember last opened tab (schedule or cargo)
+    - Caravans: remember interrupt window position
+    - Caravans: fix crash clicking a caravan twice in the same tick
+---------------------------------------------------------------------------------------------------
+Version: 3.0.56
+Date: 2025-08-19
+  Changes:
+    - Added get machine replacement interface function
+    - Caravans: fixed conditions/actions with `0` again
+---------------------------------------------------------------------------------------------------
+Version: 3.0.55
+Date: 2025-08-18
+  Changes:
+    - Added new api for digosaurus `remote.call("py_digosaurs", "new_digosaur", "digosaur_name", mining_bonus, "digosaur_mining_proxy")`
+    - Added new api for digosaurus `remote.call("py_digosaurs", "remove_digosaur", "digosaur_name")`
+---------------------------------------------------------------------------------------------------
+Version: 3.0.54
+Date: 2025-08-17
+  Changes:
+    - Fixed bio-crane power usage when active.
+    - Fixed speed of Wood Processing Units MK 2+ with sawblades TURD.
+    - Fixed TURD buildings spilling on upgrade when they shouldn't.
+    - Fixed error in sprite loader with certain mod sets.
+    - Updated RU locale (thanks, Astorin!).
+    - Fix crash migrating fluids in biofluid system.
+    - Increased Auog paddock MK 02/03/04 speeds slightly to round up when full of matching MK Auog modules.
+    - Caravans: removed debug chat message when opening caravan manager.
+    - Caravans: fixed item-count conditions on caravan interrupts being '0' when previously set.
+    - Caravans: fixed dropdown constantly closing when setting caravan actions in remote view.
+    - Caravans: fixed cargo tab being inaccessible in remote view.
+    - Caravans: fixed crash picking up caravans as a non-character.
+    - Caravans: fixed crash in on_player_main_inventory_changed.
+    - Caravans: fixed crash migrating now-removed signals.
+    - Caravans: fixed crash using carrot with a GUI open.
+    - Caravans: fixed the static circuit comparisons would always fail.
+    - Caravans: fixed that editing an existing interrupt wouldn't allow changing the name.
+    - Caravans: fixed crash when selecting TURD fluidavan.
+    - Removed debug chat message when opening caravan manager
+    - Caravans: fixed that food couldn't be manually transferred to a fluidavan.
+    - Fixed crashed when clicking a bioport when omnicompression was installed.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.53
+Date: 2025-8-13
+  Changes:
+    - Fixed crane subgroups
+---------------------------------------------------------------------------------------------------
+Version: 3.0.52
+Date: 2025-8-13
+  Changes:
+    - Added new cranes that can be enabled in the startup settings.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.51
+Date: 2025-8-12
+  Changes:
+    - Fixed another crash placing buildings in remote view.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.50
+Date: 2025-8-12
+  Changes:
+    - Fixed crash placing buildings in remote view.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.49
+Date: 2025-8-12
+  Changes:
+    - Fixed crash with WPU TURD.
+    - Fixed crash setting caravan stations in interrupts.
+    - Fixed crash clicking inventory with a fluid caravan open.
+    - Fixed crash clicking a caravan with a caravan remote (carrot).
+    - Fixed crash clicking partially-full fluid caravan.
+    - Fixed confusing dried meat locale.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.48
+Date: 2025-8-12
+  Changes:
+    - New recipe to convert bonemeal into geothermal water
+    - Fish and WPU now use `-turd` instead of `turd-``
+    - Fixed Icons Blinking if blinking icons are disabled. Resolves https://github.com/pyanodon/pybugreports/issues/1090
+    - Invalid food items (including spoil results) in the dig site will now be ejected to trash slots. Resolves https://github.com/pyanodon/pybugreports/issues/1110
+    - Fixed a potential crash in interrupts migrations
+    - Added a TURD sign to the icons of TURD buildings so they're easier to differentiate in a GUI. Resolves https://github.com/pyanodon/pybugreports/issues/1107
+    - Added a TURD sign to the icons of TURD recipes so they're easier to differentiate in a GUI
+    - Fixed a potential crash in interrupts migrations.
+    - Caravan GUI has been remade. Should now be more responsive and nicer to use. https://github.com/pyanodon/pyalienlife/pull/329
+    - Fixed mining a entity in a caravan's schedule did not update the caravan GUI with "Destination is unavailable. Click here to reassign it.".
+    - Fixed caravan GUI crash after clicking the ground while in the "Destination is unavailable. Click here to reassign it." state. Resolves https://github.com/pyanodon/pybugreports/issues/1113
+    - Fixed re-assigning to the player whilst in the "Destination is unavailable. Click here to reassign it." state would only keep track of the player entity, and not the player controller. (relevant if the player dies or turns into a horse-man)
+    - Fixed TURD recipes becoming locked after another mod triggers reset_technology_effects
+    - Fixed selecting a TURD that changes entities not changing ghosts to the new entity
+    - Fixed that you could place a TURD entity without having the TURD selected
+    - Fixed that you could place a normal entity when you have an entity-replacing TURD selected
+    - Fixed Bulk Inserter 1 and 2 technologies not having the correct prerequesites and dependants. Resolves https://github.com/pyanodon/pybugreports/issues/1086 and https://github.com/pyanodon/pybugreports/issues/1099
+    - TURD selection seach now respects locale. Resolves https://github.com/pyanodon/pybugreports/issues/669
+    - Added a new interrupt, 'outpost-item-count', which allows you to choose the target outpost from which to read the item count, similar to 'target-item-count'
+    - Fixed dig sites not respecting control behavior (circuit enable/disable)
+    - Fixed that caravan food would allow 1 more action per food item than intended.
+    - Fixed many caravan interrupts quirks. They now behave like train interrupts.
+    - Added and/or buttons to caravan's interrupt conditions
+    - Clicking on a caravan while trying to place a building will no longer open the caravan GUI (just like vanilla GUIs).
+    - Hide some disabled bone meal recipes. Resolves https://github.com/pyanodon/pybugreports/issues/1126
+    - Add fluid caravans, creatures capable of transporting fluids between two fluid outposts.
+    - Fixed collision mask of mega farm's cargo pod
+---------------------------------------------------------------------------------------------------
+Version: 3.0.47
+Date: 2025-7-20
+  Changes:
+    - Fixed underground vessel occasionally not connecting to normal vessel with Squeak Through.
+    - Fixed some Ukrainian locale strings.
+    - Fixed typo: Xenogeneic cells -> Xenogenic cells
+    - Seasponge and a ton of other alien life modules have proper shadow now.
+    - Vatbrain range got swoler by 1 tile in the north AND east directions!
+    - Fixed vatbrain range to be accurate to what is shown to the player.
+    - Fixed Wyrmholes not having worms (thanks, O5MO!). Resolves https://github.com/pyanodon/pybugreports/issues/1082 and https://github.com/pyanodon/pybugreports/issues/994
+    - Fixed a typo in sweetened biomass TURD recipe description
+    - Fixed caravans not displaying alerts when out of food
+    - Destroying caravan's destination no longer removes the schedule and instead shows a new alert prompting the user to select a new destination
+    - Updated food slot and food alert graphics
+    - Made caravans update reference to player's character if it changes. Resolves https://github.com/pyanodon/pybugreports/issues/917
+    - Fixed caravans treating interrupt with no conditions as having conditions fulfilled. Resolves https://github.com/pyanodon/pybugreports/issues/1092
+    - Fixed caravans unnecessarily going idle when changing "wait for condition" checkbox. Resolves https://github.com/pyanodon/pybugreports/issues/984
+    - Fixed caravans not updating the action in progress when reordering schedule. Resolves https://github.com/pyanodon/pybugreports/issues/1078
+    - Fixed setting the equality for caravan interrupt circuit conditions causing a crash. Resolves https://github.com/pyanodon/pybugreports/issues/1101
+    - Added short names for some actions
+    - Prevented having 2 caravan interrupts with the same name. Resolves https://github.com/pyanodon/pybugreports/issues/1102
+    - Fixed sweet syrup unbarreling returning the wrong temperature syrup. Resolves https://github.com/pyanodon/pybugreports/issues/1055
+    - Fixed underground vessel not connecting when placed with click-dragging. Resolves https://github.com/pyanodon/pybugreports/issues/1043
+---------------------------------------------------------------------------------------------------
+Version: 3.0.46
+Date: 2025-6-29
+  Changes:
+    - Fixed locale file having poorly worded sentence in laser-cutting turd.
+    - Respects flipped buildings when replacing building with TURD version.
+    - Bonemeal recipe changed to use bioreactor if pyhightech isn't enabled (resolves https://github.com/pyanodon/pybugreports/issues/1048).
+    - Renamed "Logistic Station" to "Wyrmhole".
+    - Changed the internal name for Wyrmholes from "pydrive" to "wyrmhole".
+    - Fixed improved sponge recipe outputting too few sponges.
+    - Fixed a very old migration.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.45
+Date: 2025-6-2
+  Changes:
+    - Crash fixes.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.44
+Date: 2025-6-1
+  Changes:
+    - Fixed migration crash involving simik turd path 2.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.43
+Date: 2025-6-1
+  Changes:
+    - Changed spore collectors to use research productivity instead of 3 different recipes
+    - Made bhoddos breeding less random
+    - The pyHT urea recipe is now marked as hidden.
+    - Added a new recycling recipe for extra cages. Resolves https://github.com/pyanodon/pybugreports/issues/965
+    - Fixed fish TURD fish farms not having passthru pipe connections. Resolves https://github.com/pyanodon/pybugreports/issues/955
+    - Fix crash with caravan interupt migrations. Resolves https://github.com/pyanodon/pybugreports/issues/909
+    - Farm recipe icons are now numbered.
+    - Fixed harvesters placed on a smart farm changing circuit conditions when the smart farm creates new crops. Resolves https://github.com/pyanodon/pybugreports/issues/988
+    - Fixed mk2+ vrauk breeding stats. Resolves https://github.com/pyanodon/pybugreports/issues/997
+    - Fixed icons and z-ordering for logistic station. Resolves https://github.com/pyanodon/pybugreports/issues/994
+    - Changed vrauk mk2+ recipe to show probabilities properly again.
+    - Fixed missing recipe subgroup for titanium cage recycling.
+    - Fixed productivity modules could be inserted into compost plants but the modules had no effect. Resolves https://github.com/pyanodon/pybugreports/issues/1004
+    - Added a player reach distance check when removing food from dig site. Resolves https://github.com/pyanodon/pybugreports/issues/1003
+    - Fixed MK02-MK04 fish and arqad maggots not rendering the pip levels. Resolves https://github.com/pyanodon/pybugreports/issues/999
+    - Buffed all three paths of simik turd path 2.
+    - Increased sulfuric acid from xeno rendering by a factor of 10X.
+    - Decreased alien bacteria requirements in yaedols cultivation MK04 by a factor of 4.
+    - Greatly boosted the output for the "mass creature production" technology at utility science.
+    - Mukmoux manure recipes now generate manure bacteria as a byproduct.
+  Biofluid:
+    - Biofluid overhaul with the following fixes and improvements (Resolves https://github.com/pyanodon/pybugreports/issues/973):
+    - Biofluid bots are no longer given jobs to deliver 0 units of fluid.
+    - When picking a Bioport to service a request, the system now tries them from closest first to farthest last.
+    - Fixed a problem where Provider tanks would become permanently disabled when their contents were erroneously reserved.
+    - Full Provider tanks are considered to have infinite fluid available, allowing a well-supplied tank to service many more bots.
+    - Increased the tank size of both Provider and Requestor tanks from 20k to 100k, allowing for much greater throughput on a single route.
+    - Fixed a graphical problem where the glow layer was improperly rendering on runs of vertical vessels.
+    - Fixed a graphical problem where south-facing vessel-to-ground did not join correctly to adjacent vessels.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.42
+Date: 2025-4-12
+  Changes:
+    - Add missing migration for new soot separation technology.
+    - Fixed actions being incorrect size in interrupt target gui
+    - Fixed caravan status indicator being slightly misaligned
+    - Fixed incorrect self-interrupt behaviour.
+    - Dingrit food MK02 is now unlocked at dingrits stage 2 instead of dingrits stage 3.
+    - Fixed reseting tired dingrits mk01 would give dingrits mk02.
+    - Increased the fuel value of alpha dingrits from 250MJ -> 1.5GJ.
+    - Changed alpha dingrits burnt result from tired dingrits MK01 to dingrits MK04.
+    - Fixed constant "new recipe notification" for TURD recipes. Resolves https://github.com/pyanodon/pybugreports/issues/510
+    - Fixed caravans incorrectly evaluating some interrupt conditions. Resolves https://github.com/pyanodon/pybugreports/issues/914 and https://github.com/pyanodon/pybugreports/issues/905
+    - Fixed a crash when deleting interrupts in multiplayer. Resolves https://github.com/pyanodon/pybugreports/issues/909
+    - Fixed a crash when adding schedule to nuclear caravans. Resolves https://github.com/pyanodon/pybugreports/issues/924
+    - Fixed that alpha Dingrits couldn't be used in recipes. Resolves https://github.com/pyanodon/pybugreports/issues/929
+    - Fixed Vrauks mk04 recipe. Resolves https://github.com/pyanodon/pybugreports/issues/931
+    - Fixed keratin output appearing in incorrect improved simik rendering recipes. Resolves https://github.com/pyanodon/pybugreports/issues/915
+    - The fish farm can now pass-thru fluids. Only on the outputs. Resolves https://github.com/pyanodon/pybugreports/issues/908
+    - Slightly buffed the auog yield from auog maturing MK02. Resolves https://github.com/pyanodon/pybugreports/issues/935
+    - Fixed oculas not respecting disabled logistic sections. Resolves https://github.com/pyanodon/pybugreports/issues/919
+    - Fixed nexelit ore not appearing in remote view search. Resolves https://github.com/pyanodon/pybugreports/issues/906
+    - Fixed barrel loops involving the arqad C.A.G.S. turd. Resolves https://github.com/pyanodon/pybugreports/issues/902
+    - Added new pyphoon bay recipes that allow resting of dingrits MK02, dingrits MK03, dingrits MK04, simik MK02, simik MK03, and , simik MK04. Resolves https://github.com/pyanodon/pybugreports/issues/874
+    - Removed productivity from a bunch of bioprinting and data array recipes to match 1.1.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.41
+Date: 2025-3-7
+  Changes:
+    - Made "Open caravan" button in outposts and codex put player in remote view.
+    - Reverted the change that made caravan gui close when caravan is out of reach. Resolves https://github.com/pyanodon/pybugreports/issues/900
+---------------------------------------------------------------------------------------------------
+Version: 3.0.40
+Date: 2025-3-4
+  Changes:
+    - Fixed some caravan actions consuming food multiple times per action. Resolves https://github.com/pyanodon/pybugreports/issues/897
+    - Fixed caravan gui not closing when caravan is out of reach.
+    - Fixed being able to interact with food slots when caravan is out of reach.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.39
+Date: 2025-3-3
+  Changes:
+    - Caravan actions now only consume food if items were transferred.
+    - Updated codex page for caravans.
+    - Fixed being able to store invalid food items using the store specific food action.
+    - Fixed possible crashes when deleting interrupts in multiplayer.
+    - Fixed interrupts not always triggering when they're supposed to.
+    - Fixed being able to add destinations on a different surface.
+    - Fixed "Open on map" button not always opening the correct surface.
+    - Fixed that caravans did not correctlt check whether an action was valid.
+    - Fixed wrong GUI key for the "not at outpost" caravan interrupt condition.
+    - Fixed action list gui having incorrect width.
+    - Fixed some caravan locale being missing.
+    - Fixed fluid mining drills not working when connected to pipelines with low fluid level.
+    - Fixed some recipes not having defined catalysts.
+    - Adjusted crafting speeds for kmauts, navens, renneas, tuuphras and yotoi aloes to be more round.
+    - Shrunk the sprite size of the fast wood forestry by 1 tile so that you could now see what is built behind it.
+    - Fixed incorrect names for cadaveric farm item recipes. Resolves https://github.com/pyanodon/pybugreports/issues/892
+    - Fixed that kickalk and arum smart farms did not function. Resolves https://github.com/pyanodon/pybugreports/issues/890
+    - Fixed incorrect fluid box locations for the pyphoon bay. Resolves https://github.com/pyanodon/pybugreports/issues/885
+---------------------------------------------------------------------------------------------------
+Version: 3.0.38
+Date: 2025-2-27
+  Changes:
+    - Fixed that the "circuit-condition-static" could incorrectly count the number of signals on an outpost.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.37
+Date: 2025-2-27
+  Changes:
+    - Resolve migration issue with the "circuit-condition-static" action.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.36
+Date: 2025-2-27
+  Changes:
+    - Standardized button GUI styling across all caravan GUIs
+    - Fixed crash when checking "Allow interrupting other interrupts" on a caravan in some cases. Resolves https://github.com/pyanodon/pybugreports/issues/879
+    - Fixed migration issue when migrating saves with the "circuit condition static" caravan condition. Resolves https://github.com/pyanodon/pybugreports/issues/880
+    - Fixed that the "circuit condition with static value" caravan action would never actually check the condition and just return true.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.35
+Date: 2025-2-26
+  Changes:
+    - Methanol is properly marked as a catalyst in formamide recipe.  Resolves https://github.com/pyanodon/pybugreports/issues/871
+    - Higher tier seaweed buildings now have the correct base speed again.  Resolves https://github.com/pyanodon/pybugreports/issues/842
+    - Decreased volume for the reproductive complex.
+    - Edited working sound aggregation for the reproductive complex such that only 1 smooth jazz plays concurrently.
+    - Updated the locale of the moss turd. Resolves https://github.com/pyanodon/pybugreports/issues/826
+    - Fixed sap MK02 could not be made in a MK1 sap extractor. Resolves https://github.com/pyanodon/pybugreports/issues/828
+    - Moved soot separation recipes to a dedicated technology. Resolves https://github.com/pyanodon/pybugreports/issues/825
+    - Migrated the internal name of the "vacuum-tube-electronics" technology to "electronics". Resolves https://github.com/pyanodon/pybugreports/issues/453
+    - Migrated the internal name of the "railway-mk01" technology to "railway". Resolves https://github.com/pyanodon/pybugreports/issues/453
+    - Fixed crash starting a new game without AE. Resolves https://github.com/pyanodon/pybugreports/issues/831
+    - Fixed crash deleting a silo during rocket launch. Resolves https://github.com/pyanodon/pybugreports/issues/832
+    - Updated Ukrainian translation.
+    - Fixed floating-point crafting speeds for the arqad apiary. Resolves https://github.com/pyanodon/pybugreports/issues/862
+    - Caravans schedules now support interrupts. Huge thank-you to O5M0 for the amazing PR. https://github.com/pyanodon/pyalienlife/pull/296
+    - Increased inventory size of caravans 1 -> 2 and aerial caravans 2 -> 4
+    - Improved many aspects of caravan GUI.
+    - Added new actions to caravans.
+    - Increased selction boxes of all caravans to fit better with the graphics.
+    - Fixed seaweed crop generating pollution. Resolves https://github.com/pyanodon/pybugreports/issues/837
+    - Fixed kicalk turd path 1 eating barrels. Resolves https://github.com/pyanodon/pybugreports/issues/841
+    - Fixed missing tiers of yotoi fruit smartfarm. Resolves https://github.com/pyanodon/pybugreports/issues/878
+    - Fixed that arum and kicalk could not be farmed using smart farms. Resolves https://github.com/pyanodon/pybugreports/issues/875
+    - Adjusted the recipe category of guar. Resolves https://github.com/pyanodon/pybugreports/issues/856
+---------------------------------------------------------------------------------------------------
+Version: 3.0.34
+Date: 2025-1-20
+  Changes:
+    - Fixed data array not accepting modules. Resolves https://github.com/pyanodon/pybugreports/issues/824
+    - Standardized crafting speeds for the ulric corral to no longer result in floating point crafting times.
+    - Removed idle sounds for the ulric corral.
+    - The ulric corral animation now has a fadein/fadeout animation instead of instantly spawning the animals in during the working animation.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.33
+Date: 2025-1-20
+  Changes:
+    - Caravans now can compare a circuit condition to a static value.
+    - Adapted all pyAL events to use py.on_event instead of script.on_event
+    - All biofluid entities no longer show "disabled by script" and instead shows a custom status with indicator colors.
+    - The digosaur dig site no longer show "disabled by script" and instead shows a custom status with indicator colors.
+    - pyAL farm buildings no longer show "disabled by script" and instead shows a custom status explaining which module it wants.
+    - Increased the mining time of the dig site from 2s -> 0.5s.
+    - Renamed "cottongut basic food" to "basic cottongut food".
+    - Replaced deprecated .minable with .minable_flag
+    - Removed all legacy low-res graphic files from pyanodon.
+    - Standardized crafting speeds for the kicalk plantation to no longer result in floating point crafting times.
+    - Removed hyphens from most item, fluid, entity, and recipe names in order to aid in itemsearch.
+    - Allowed productivity in the guano -> gunpowder recipe.
+    - Improved the pipe connection graphics for the seaweed farm. Resolves https://github.com/pyanodon/pybugreports/issues/472
+    - Biofluid requesters now default to request size of 10k instead of 0. Resolves https://github.com/pyanodon/pybugreports/issues/813
+    - Fixed certain turds (example: arqad 2) not applying their productivity effect. Resolves https://github.com/pyanodon/pybugreports/issues/809
+    - Slowed all sap recipes by 4x. Increased their output by 4x. This aids in belt stacking. Resolves https://github.com/pyanodon/pybugreports/issues/790
+    - Updated locale for space dingrits chain and ulric infusion. Resolves https://github.com/pyanodon/pybugreports/issues/816
+    - The desulfurization unit is now unlocked with fawogae turd path 2. Resolves https://github.com/pyanodon/pybugreports/issues/812
+    - Renamed bioreserve to native flora. Resolves https://github.com/pyanodon/pybugreports/issues/788
+    - Added belt immunity to phadaisus. Only effects newly placed phadaisus. Resolves https://github.com/pyanodon/pybugreports/issues/612
+    - The farm building disable code is no longer limited to 1 machine every 2 seconds and now instead does 1/8th of your machines every 2 seconds. Resolves https://github.com/pyanodon/pybugreports/issues/457
+---------------------------------------------------------------------------------------------------
+Version: 3.0.32
+Date: 2025-1-2
+  Changes:
+    - Biomass destruction only generates methane if pyHT installed. Resolves https://github.com/pyanodon/pybugreports/issues/794
+    - Greatly increased the science pack requirement for the wood processing unit turd from 500 -> 7000. Resolves https://github.com/pyanodon/pybugreports/issues/758
+    - Fix the base productivity on Composter from Composter TURD path 2.
+    - All caravans can use all caravan outpost types
+    - Added a bhoddos to uranium ore phytomining recipe
+    - Xeno raising recipes 1-4 are now properly assigned to the corresponding technologies
+  TURD:
+    - Composter TURD path 2 no longer generates methanol. Now it instead generates coalbed gas. Resolves https://github.com/pyanodon/pybugreports/issues/757
+    - Redid bioreactor TURD entirely.
+    - Fixed a crash when reverting a TURD that changes a machine. Resolves https://github.com/pyanodon/pybugreports/issues/736
+    - Fixed picked TURDs appearing to be re-pickable when they were not. Resolves https://github.com/pyanodon/pybugreports/issues/769
+    - Slight buff to moss TURD path 1 (chlorinated water prod bonus 30% -> 40%)
+    - Slight buff to sap TURD path 1 (Productivity modules are now allowed on the ash recipe)
+    - Slight buff to seaweed TURD path 1
+---------------------------------------------------------------------------------------------------
+Version: 3.0.31
+Date: 2024-11-29
+  Changes:
+    - Added FSM animations to the incubator. Resolves https://github.com/pyanodon/pybugreports/issues/753
+    - Improved the pipe connection graphics for the incubator.
+    - Muted the working sounds for the incubator.
+    - Moved Underground Vessel for the biofluid network from Biofluid Stage 2 to Biofluid Stage 1
+---------------------------------------------------------------------------------------------------
+Version: 3.0.30
+Date: 2024-11-29
+  Changes:
+    - Fixed explosions in YAFC.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.29
+Date: 2024-11-29
+  Changes:
+    - Fixed MK01 sap extractors not accepting MK02+ sap tree modules.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.28
+Date: 2024-11-29
+  Changes:
+    - Fixed legacy wood processing unit missing the "wpu-handcrafting" crafting category.
+    - Fixed sap extractor loader output would always output to the left side of the belt.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.27
+Date: 2024-11-29
+  Changes:
+    - Fixed sap extractor loader output not working in north or east facing directions.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.26
+Date: 2024-11-29
+  Changes:
+    - Caravan, aerial caravan, nuclear caravan, ocula now have a 1-chunk built in radar range.
+    - Fixed milk barreling recipes did not work. https://github.com/pyanodon/pyalienlife/pull/278
+    - Fixed incorrect crafting speed for fish farms MK02-MK04.
+    - Moss MK02-MK04 breeding recipes are now significantly cheaper.
+    - Fast wood forestry animation improvements:
+      Animation now uses FSM to ensure no floating robots when the machine stops crafting.
+      Animation no longer extents past the bounding box.
+      Animation plays 2x faster.
+    - The guar technology has been moved from logistics science to py science pack 2.
+    - The guar MK02 technology has been moved from py science pack 2 to chemical science.
+    - Changed the recipes for seaweed module breeding. Resolves https://github.com/pyanodon/pybugreports/issues/745
+    - Fixed incorrect sap module categories. Resolves https://github.com/pyanodon/pybugreports/issues/734
+    - Fixed Inconsistent Fawogae Plantation crafting speed. Resolves https://github.com/pyanodon/pybugreports/issues/750
+    - The sponge culture output fluidboxes are now filtered to saline water and can pass-through. Resolves https://github.com/pyanodon/pybugreports/issues/553
+    - Fixed floating-point crafting speeds in the sponge culture.
+    - Increased the health of the sponge culture 100, 100, 100, 100 -> 300, 600, 900, 1200.
+    - The sap extractor now has an inbuilt loader. Works with belt stacking technologies.
+      Migration notice: Existing versions of this machine will not have the loader output and be marked with the (Legacy) tag. Remove this tag by simply mining the sap extractor and re-building it.
+    - The auog generator no longer has +200% effectivity. In return, all auogs have had their fuel value buffed by 2x. (This change only exists to simplify the mathematics.)
+    - The caravan can now transfer items with crawdad, dingrido, tank, car, mecha zungror, and phadaisus.
+  TURD:
+    - Rebalanced path 1 and path 3 of the fast wood forestry turd.
+    - Rebalanced path 2 and path 3 of the composter turd.
+    - Rebalanced all three paths of the vonix turd.
+    - Migration notice: Changed turds will have a 10-hour grace period to change to a different option.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.25
+Date: 2024-11-20
+  Changes:
+    - Removed the server administrator requirement when selecting turd upgrades.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.24
+Date: 2024-11-19
+  Changes:
+    - Fixed digosaurs pywiki page missing [item=dried-meat] → 1 ore info. Resolves https://github.com/pyanodon/pybugreports/issues/725
+    - Make fluidboxes of liquids consistent among food items.
+    - Fixed a crash when clicking on the "Unavaliable" button in the fish TURD while dousing pumps is selected.
+    - Fixed a crash migrating TURDs
+---------------------------------------------------------------------------------------------------
+Version: 3.0.23
+Date: 2024-11-17
+  Changes:
+    - fungal-substrate-01, fungal-substrate-02, fungal-substrate-03 are now affected by productivity modules.
+    - The serine recipe is now effected by productivity modules.
+    - Increased the health of the fish farm 100 -> 500.
+    - Reverted "Removed vrauk cocoons from the caravan recipe."
+    - Fixed sweet tooth turd and sawblades turd not allowing for fast upgrade/downgrade.
+    - Fixed crash when pyAE is missing.
+  TURD:
+    - Rebalanced the turd reset technology scaling factor from 2^N to 1.5^N.
+    - Rebalanced all 3 mukmoux turds. Added a 10 hour grace period for a free mukmoux turd reset.
+    - Rebalanced all 3 fish turds. Added a 10 hour grace period for a free fish turd reset.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.22
+Date: 2024-11-14
+  Changes:
+    - Removed vrauk cocoons from the caravan recipe.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.21
+Date: 2024-11-14
+  Changes:
+    - Fixed ghosted caravan controls not opening the caravan scheduler. Resolves https://github.com/pyanodon/pybugreports/issues/687
+    - Standardized productivity allowance in korlex -> fiber and yotoi -> fiber recipes. Resolves https://github.com/pyanodon/pybugreports/issues/570
+    - Oculas are no longer minable while in-transit.
+    - Placing down an ocula will now cause that ocula to search the entire map for an available eyepod and fly to it. Resolves https://github.com/pyanodon/pybugreports/issues/388
+    - Fixed crawdad not eating a new piece of food to continue to fuel modules even when both slots have stacks of food loaded. Resolves https://github.com/pyanodon/pybugreports/issues/563
+    - Crawdad, dingrido, and phadaisus now support automated logistics requests.
+    - Bedding recipes now allow productivity modules.
+    - Reduced the time to craft a caravan outpost from 50 seconds -> 1 second.
+    - Fixed that the biofluid network vessels were effected by the max extent parameter. Adjusted max extent to 2,000,000 tiles.
+    - Changed internal name of py-satellite back to satellite.
+    - Fixed that search on Caravan Manager produces crash. Resolves https://github.com/pyanodon/pybugreports/issues/712
+    - Removed the manure requirement from the higher tiers of fawogae recipes.
+  TURD:
+    - Nerfed prod % for sawblade modules. MK01: 25% -> 5%, MK02: 25% -> 7%, MK03: 25% -> 10%, MK04: 25% -> 12%.
+    - Fixed that mixing kickalk path 1 with wood processing unit path 2 would brick your save and prevent bedding from being craftable.
+    - Allowed free 10 hour resetting of the wood processing unit TURD.
+    - TURD modules and TURD beacons are now hidden in both factoriopedia and the pyAL machine module selection lists.
+    - Fixed bioreactor turd not requiring the baffles for use in the turd bioreactor recipes. Resolves https://github.com/pyanodon/pybugreports/issues/711
+---------------------------------------------------------------------------------------------------
+Version: 3.0.20
+Date: 2024-11-9
+  Changes:
+    - Hotfix for crashy migration introduced in 3.0.19
+---------------------------------------------------------------------------------------------------
+Version: 3.0.19
+Date: 2024-11-9
+  Changes:
+    - Ported the biofluid network into 2.0
+    - Greatly buffed the Heavy-metal ATPases recipe from 2x output to 15x output.
+    - Allowed productivity in the Heavy-metal ATPases recipe.
+    - Allowed productivity in the various fish products -> fertilizer recipes.
+    - Buffed the fertilizer-5 recipe. ammonium-chloride 20 -> 1, zogna-bacteria 20 -> 10, fine-powdered-biomass 0 -> 2, allowed productivity.
+    - Buffed the fertilizer-2 recipe. guano 3 -> 1, ammonium-chloride 20 -> 2.
+    - Deleted the micromine turd.
+    - The micromine machine now has a fixed recipe for incubated petri dishes.
+    - The "transfer all items" caravan action will now preserve metadata for even more items such as equipment grids, blueprint data, and upgrade planner data.
+    - The "transfer all items" and "wait until N" caravan actions now sort and merge both the output and input inventories after delivery. Resolves https://github.com/pyanodon/pybugreports/issues/670
+    - Deleted duplicate recipe for soil seperation from the pycodex.
+    - Fixed a bug in the caravan GUI causing the "play" and "pause" buttons to show different information than the actual internal state.
+    - Fixed that caravans had no collision with most entities in the game.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.18
+Date: 2024-11-7
+  Changes:
+    - Fixed Caravan task list missing scroll bar. Resolves https://github.com/pyanodon/pybugreports/issues/683
+    - Fixed naming inconsistencies in the Guar module uplifting recipes. Resolves https://github.com/pyanodon/pybugreports/issues/682
+    - Deleted unused organics -> wood biomass recipes from factoriopedia. Resolves https://github.com/pyanodon/pybugreports/issues/681
+    - Updated Uk translation.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.17
+Date: 2024-11-7
+  Changes:
+    - Made most crafting machines flippable.
+    - Fixed that composting recipe names were not properly localised and hardcoded to english.
+    - Fixed unknown key errors in several composting recipes.
+    - Caravans can now consume jerky. Each jerky = 1 action.
+    - Digosaurus can now consume jerky. Each jerky = 1 ore mined.
+    - [space-age] Fixed a crash related to spoilage products in the caravan fuel slot. Resolves https://github.com/pyanodon/pybugreports/issues/676
+---------------------------------------------------------------------------------------------------
+Version: 3.0.16
+Date: 2024-11-5
+  Changes:
+    - Deleted duplicate vatbrain cartridge item prototypes from factoriopedia.
+    - Fixed unfriendly usage of YAFC's script_enabled table. Resolves https://github.com/pyanodon/pybugreports/issues/672
+    - Fixed softlock due to uncraftable ulric pens. Resolves https://github.com/pyanodon/pybugreports/issues/671
+    - Added missing composter recipes for biocrud, rich biocrud, floraspollinin, sorted animal eyes, animal reflectors, dried meat, and biocarnation.
+    - Removed unused "organics" item from the game files.
+    - Fixed that the MK pips for compostable items did not appear in the composter recipe icons.
+    - Phytomining biomass items now properly define a biomass fuel_value of 2.5MJ.
+    - Updated Russian locale (Shadow_man)
+---------------------------------------------------------------------------------------------------
+Version: 3.0.15
+Date: 2024-10-2
+  Changes:
+    - Added Ukrainian translation (incomplete for now as items.cfg is not fully translated yet)
+    - The vanilla edible raw-fish item is now hidden in factoriopedia.
+    - Fixed crash related to setting certain values in the caravan GUI. https://github.com/pyanodon/pybugreports/issues/648
+    - Fixed the contents of "packed" caravans being deleted in certain cases.
+    - Fixed duplicate text in the packed caravan inventory preview item tooltip.
+    - Fixed minor grammar mistake in the yotoi-fruit-mk02 turd recipe english localised description.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.14
+Date: 2024-10-30
+  Changes:
+    - Fixed improved animal icon scaling
+    - Greatly buffed the py3 skin -> olechemicals recipe. This is now an alien bacteria producer instead of an alien bacteria consumer.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.13
+Date: 2024-10-29
+  Changes:
+    - Fixed crash related to circuit connected mining drills. (https://www.reddit.com/r/pyanodons/comments/1gdsyao/py_1000hours_save_trying_to_convert_to_20/)
+    - Removed ash
+---------------------------------------------------------------------------------------------------
+Version: 3.0.12
+Date: 2024-10-29
+  Changes:
+    - fixed quality modules wouldnt fit in the module slots
+---------------------------------------------------------------------------------------------------
+Version: 3.0.11
+Date: 2024-10-29
+  Changes:
+    - Fixed caravans deleting items when filling outpost or getting food
+    - Fixed certain pipe connections disconnecting with squeak through installed.
+    - Fixed that caravans transferring items between the output would delete the quality/durability/health data of the item.
+    - Dingridos no longer obliterate trains and offshore pupms.
+    - Fixed moonlight turd making excess lamps.
+    - Fixed caged animal recipes: upgraded arthurians, cognition osteochain and variable spinneret kiloglider return cages
+    - Unify improved animal icons
+    - Removed ash
+---------------------------------------------------------------------------------------------------
+Version: 3.0.10
+Date: 2024-10-27
+  Changes:
+    - Fixed ralesia plantations not being unlocked by their tech.
+    - Updated Russian translation.
+    - Fixed a crashy migration related to bhoddos turd path 1.
+    - Removed ash
+---------------------------------------------------------------------------------------------------
+Version: 3.0.9
+Date: 2024-10-24
+  Changes:
+    - Fixed inconsistent spelling of ralesia.
+    - Renamed the "collector" to "flora collector".
+    - Higher tiers of the flora collector no longer just buff mining speed. Higher tiers now also buff mining radius, resource drain, and number of module slots.
+    - Allowed productivity modules in the flora collector.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.8
+Date: 2024-10-23
+  Changes:
+    - Fixed reproductive centers not accepting arqad and arthurian modules when pyAE was installed.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.7
+Date: 2024-10-21
+  Changes:
+    - Fixed a crash when starting a new save.
+    - Updated the Russian localization (by Shadow_man).
+---------------------------------------------------------------------------------------------------
+Version: 3.0.6
+Date: 2024-10-21
+  Changes:
+    - Fixed a crash related to caravans and migration of the empty barrel item prototype.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.5
+Date: 2024-10-21
+  Changes:
+    - Restructured the early game tech tree to make use of trigger techs.
+    - Fixed lamps were not researchable.
+    - Fixed the green circuit recipe being unlocked earlier than intended.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.4
+Date: 2024-10-21
+  Changes:
+    - Deleted more old crashy migration files.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.3
+Date: 2024-10-21
+  Changes:
+    - Deleted old crashy migration file related to sap and seaweed turds.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.2
+Date: 2024-10-21
+  Changes:
+    - Fixed various data-stage crashes when pyAE or pyHT are not installed.
+    - Nonconductive-phazogen is now crafted in the nano-assembler instead of the incubator.
+---------------------------------------------------------------------------------------------------
+Version: 3.0.1
+Date: 2024-10-21
+  Changes:
+    - Merged ralesia and relesias items to allow quality to work
+    - Merged py-fertilizer and fertilizer items to fix quality errors
+---------------------------------------------------------------------------------------------------
+Version: 3.0.0
+Date: 2024-10-20
+  Changes:
+    - Fixed some recipes outputting more steam than input water when using productivity modules.
+    - Added an alt-recipe for guano.
+    - Allowed productivity in the nitrous oxide recipe.
+    - Greatly simplified the deluxe workers food recipe.
+    - Added an incompatibility with the mod "omnimatter_permutation" due to breaking the TURD system.
+    - Increased the fuel value of auogs. 250MW, 300MW, 350MW, 400MW -> 250MW, 500MW, 750MW, 1000MW.
+    - Increased the energy usage of the logistic station from 10MW -> 250MW.
+    - Added a new recipe for chitin -> xenogenenic cells. (https://github.com/pyanodon/pybugreports/issues/582)
+    - Fixed a crash related to caravan GUIs (https://github.com/pyanodon/pybugreports/issues/602)
+    - Fixed that the smart farm would not function when combined with the "Combat mechanics overhaul" mod. (https://github.com/pyanodon/pybugreports/issues/583)
+    - Renamed "Dragon breath" to "Phadaisus breath"
+    - Fixed certian locale strings referencing a "spidertron"? No idea what that is. In this household we build the mecha zungror. (https://github.com/pyanodon/pybugreports/issues/599)
+  TURD:
+    - Added a new turd for the wood processing unit.
+    - Greatly buffed all three paths of the fast wood forestry turd.
+    - Greatly buffed all three paths of the atomizer turd.
+    - Greatly buffed all three paths of the moondrop turd.
+    - Greatly buffed all three paths of the mukmoux turd.
+    - Greatly buffed all three paths of the zungror turd.
+    - Greatly buffed all three paths of the vonix turd.
+    - Greatly buffed all three paths of the xeno turd.
+    - Greatly buffed all three paths of the auog turd.
+    - Greatly buffed all three paths of the grod turd.
+    - Greatly buffed fawogae path 1.
+    - Fawogae path 2 now outputs 250 acid gas instead of 150 acid gas. Energy required is buffed from 8 sec -> 6 sec.
+    - Fixed several grammar issues in the muxmoux turd. (https://github.com/pyanodon/pybugreports/issues/605)
+---------------------------------------------------------------------------------------------------
+Version: 2.1.42
+Date: 2024-9-4
+  Changes:
+    - Fixed crash when copy-pasting caravan schedules.
+    - Modified requirements for a trip in the Biofluid network: provider has to have 10000 fluid present and requester has to have 10000 missing.
+    - Added map settings to control the amounts in the previous point.
+    - Modified the in-game wiki text accordingly.
+    - Buffed filtration media recipe from nanofibrils
+    - Misc. locale updates
+    - Adjusted crafting time of vrauks 2-5
+    - Removed sap, moss, and vrauk food 1 from vrauk 4 and 5
+    - Reduced bedding in vrauk 4 and 5
+    - Increased output of vrauks 4 and 5
+    - Adjusted vrauk cocoon recipes 1-5 output
+    - Adjusted vrauk cocoon 2-5 crafting time
+    - Added native flora to vrauk cocoon 1
+    - Removed sap, moss from vrauk cocoon 3-5
+    - Added fawogae to vrauk cocoon 3
+    - Removed condensed seep syrup from vrauk cocoon 4 and 5
+    - Removed pheromones from vrauk cocoon 5
+  Bugfixes:
+    - Fixed ralesia turd 3 having overlapping fluid inputs (https://github.com/pyanodon/pybugreports/issues/530)
+---------------------------------------------------------------------------------------------------
+Version: 2.1.41
+Date: 2024-6-27
+  Changes:
+    - Refined concrete and all its color variants now properly boost vehicle movement.
+    - Buffed reproductive complex speed from 0.999 -> 1
+    - Fixed that the caravan changes in version 2.1.28 were revered by mistake.
+---------------------------------------------------------------------------------------------------
+Version: 2.1.40
+Date: 2024-6-21
+  Changes:
+    - Buffed asphalt, quartz, and coal tiles from +325% speed to +350% speed in order to match all the other tiles.
+  Bugfixes:
+    - Fixed a crash related to bhoddos turd path 1. (https://mods.factorio.com/mod/pyalienlife/discussion/66759b0b1a46d1b1067e7f90)
+    - Fixed that the first tier of hazard concrete did not actually stop vehicle movement. (https://github.com/pyanodon/pybugreports/issues/490)
+    - Fixed that the pY tile speed increase did not effect mounts. (https://github.com/pyanodon/pybugreports/issues/532)
+---------------------------------------------------------------------------------------------------
+Version: 2.1.39
+Date: 2024-6-19
+  Changes:
+    - Reworked the SFX for the fastwood forestry. (https://github.com/pyanodon/pybugreports/issues/486)
+    - Added support for > ≥ < ≤ ≠ to the biofluid requester tanks. Should be interesting for temp mixing (https://github.com/pyanodon/pybugreports/issues/498)
+    - Added personal-laser-defense-equipment as a prereq for genlab turd.
+    - Added no-food/fuel alerts for caravans.
+    - Added support for using pipette drill selection on nexelit ore.
+    - Vrauks module speed buffed from 100%, 150%, 200%, 250% -> 100%, 200%, 300%, 400% in order to match the other pyAL modules.
+    - Cadaveric arum speed buffed from 100%, 125%, 150%, 175% -> 100%, 200%, 300%, 400% in order to match the other pyAL modules.
+    - Changed the number of module slots in the cadaveric arum farm building from 4,6,8,10 -> 4,8,12,16 in order to prevent floating point crafting speeds.
+  Bugfixes:
+    - Fixed that the caravan global gui search bar would crash when used. (https://github.com/pyanodon/pybugreports/issues/517)
+    - Fixed crash while opening the caravan gui multiple times (https://github.com/pyanodon/pybugreports/issues/522)
+    - Fixed "Composter MK 01" displaying twice in the 'made-in' section for biomass recipes.
+  Locale:
+    - Added Russian translation to the caravan global GUI. (https://github.com/pyanodon/pyalienlife/pull/248)
+    - Fixed typos in fast wood forestry turd. (https://github.com/pyanodon/pybugreports/issues/518)
+    - Fixed missing key for upgraded caravans in the manager (https://github.com/pyanodon/pybugreports/issues/527)
+  TURD:
+    - Added a "dice" button to the TURD GUI for those who have analysis paralysis.
+    - Allowed productivity in all 3 paths of the composter TURD.
+    - Bhoddos turd path 1 now scales with number of machines. However, they only explode if actively crafting.
+    - Removed ometad from baffles.
+    - Added "Affected buildings:" text into the TURD GUI.
+---------------------------------------------------------------------------------------------------
+Version: 2.1.38
+Date: 2024-6-4
+  TURD:
+    - Added a 4th path to the moss turd. This path contains the effects of the 'legacy' path 2. This exists to aid in migration and prevent large base rebuilds.
+---------------------------------------------------------------------------------------------------
+Version: 2.1.37
+Date: 2024-6-4
+  Changes:
+    - Fixed that phadaisus was snail speed when using 0 exoskeletons.
+  TURD:
+    - Moss turd path 2 coarse fraction amount now scales with the tier of moss recipe used.
+    - Moss turd path 2 no longer removes muddy sludge.
+    - Increased the speed buff from moss turd path 1 from 10% to 25%.
+    - NOTE: If you already picked moss turd, you will have a 5 hour grace period to change them to a diffrent option.
+    - Fixed a crash when resetting moondrop turd path 2. (https://github.com/pyanodon/pybugreports/issues/516)
+---------------------------------------------------------------------------------------------------
+Version: 2.1.36
+Date: 2024-6-4
+  Mounts:
+    - Fixed bad SFX for phadaisus when flying over player-placed tiles. (https://github.com/pyanodon/pybugreports/issues/376)
+    - Fixed that the dingrido was using the tank out of fuel SFX for when it was starved. It now has its own SFX.
+    - Fixed phadaisus spazzing out the camera when giving max exoskeletons and top tier food. (https://github.com/pyanodon/pybugreports/issues/438)
+    - Fixed that the MK03 mount was faster than the MK04 mount with max exoskeletons.
+---------------------------------------------------------------------------------------------------
+Version: 2.1.35
+Date: 2024-6-3
+  Changes:
+    - Fixed that productivity couldn't be used on cottongut science recipes mk01, mk02, and mk04
+    - Fixed that the cottongut turd path 1 upgraded recipes did not accept productivity. (https://github.com/pyanodon/pybugreports/issues/493)
+    - Allowed productivity on the titanium+propene plastic recipe.
+    - Fixed that mk2 and mk3 starch recipes did not accept productivity.
+    - Allowed productivity on tuuphra path 3.
+    - Fixed the PKS recipes not accepting prod mods
+    - Fixed the PKS and cottongut turd recipes not accepting prod mods
+    - Changed dhilmos, simik, moss and xeno mk04 to use rich gas instead of regolites to allow full zero input
+    - Used combs can now be biomassed for 15 biomass each. (https://github.com/pyanodon/pybugreports/issues/492)
+    - Added a new recipe to convert used combs into residual oil and bitumen.
+    - Fixed heavy oil stage 1 technology not having any effects.
+    - Reorganized the pyAL recipe tab.
+    - The dingrido can now use its long legs to walk on top of buildings without damaging them.
+    - Renamed vat brain from vat-brain to vatbrain.
+  Bugfixes:
+    - The smart farm now properly cleans up any autoplaced tilled dirt tiles when the entity is mined.
+    - Fixed a mod compatibility crash when selecting a TURD that replaces a recipe that was deleted by a 3rd party mod. (https://github.com/pyanodon/pybugreports/issues/506)
+    - Fixed a crash related to a biofluid bioport having no fuel. (https://github.com/pyanodon/pybugreports/issues/488)
+    - Fixed that some of the bioreserve replicators did not allow productivity. (https://github.com/pyanodon/pybugreports/issues/509)
+    - Fixed that the first tier of hazard concrete did not actually stop vehicle movement. (https://github.com/pyanodon/pybugreports/issues/490)
+  TURD:
+    - Moondrop path 2 no longer deletes the original methane recipe. Now it lets you use both.
+    - Moss path 2 now outputs coarse fraction instead of gravel.
+---------------------------------------------------------------------------------------------------
+Version: 2.1.34
+Date: 2024-5-9
+  Changes:
+    - Fixed that rennea and arum seeds mk02-mk04 didnt show tier pips.
+    - Optimized the biofluid network UPS by >10X. Huge thanks to @Harvester on Discord for the test world.
+    - Increased the animation speed of vessel pipes from 0.3 to 0.5.
+    - Improved the entity description for biofluid provider chests.
+    - Nerfed the manure output from guano 16 -> 10. Buffed the crafting time from 20 sec -> 8 sec.
+    - Fixed a missing catalyst_amount=8 on the guano manure recipe.
+---------------------------------------------------------------------------------------------------
+Version: 2.1.33
+Date: 2024-4-30
+  Changes:
+    - Fixed that nexelit ore had broken graphics in low-resolution mode.
+    - Added compatibility between caravans and the remote configuration mod.
+    - Allowed caravan GUI to be opened from anywhere including map view.
+    - Fixed a crash involving caravan GUI and editor mode.
+    - Improved aerial caravan UPS by optimizing the path resolution modifier.
+---------------------------------------------------------------------------------------------------
+Version: 2.1.32
+Date: 2024-4-30
+  Changes:
+    - Fixed that the shiny caravans from creature chamber turd were not copy-pasteable.
+---------------------------------------------------------------------------------------------------
+Version: 2.1.31
+Date: 2024-4-28
+  Changes:
+    - Removed references to nauvis in the locale. Part of preparation for the next pymod.
+    - Buffed the chance for breeding fawogae MK02+ modules from 25% to 50%.
+    - Moved the ralesia turd from py4 to chem science. Also changed the text description on path 3.
+---------------------------------------------------------------------------------------------------
+Version: 2.1.30
+Date: 2024-4-26
+  Changes:
+    - Buffed korlex path 2
+---------------------------------------------------------------------------------------------------
+Version: 2.1.29
+Date: 2024-4-25
+  Changes:
+    - Fixed oculas sometimes delivering too many items (https://github.com/pyanodon/pybugreports/issues/469)
+    - Fixed that smart farms did not work when installed with the Alien Biomes mod. (https://github.com/pyanodon/pybugreports/issues/471)
+    - Added a search bar to the caravan GUI in the pyCodex
+    - Removed the incompatibility with omnimatter wood. (https://mods.factorio.com/mod/pyalienlife/discussion/65e0119af246f66d7c5548b8)
+---------------------------------------------------------------------------------------------------
+Version: 2.1.28
+Date: 2024-4-16
+  Changes:
+    - Fixed unknown key error in the new caravan GUI
+    - Fixed that having only 1 caravan would make the GUI way too long
+    - Improved the quick summary description button in the caravan GUI
+    - Caravans now show their inventory on their item tooltip
+---------------------------------------------------------------------------------------------------
+Version: 2.1.27
+Date: 2024-4-15
+  Changes:
+    - Trees now give 1.5 logs when broken instead of 2.
+    - Dead trees now give 1 logs instead of 0.5.
+    - Trees now give sap with a 10% chance instead of a 5% chance.
+    - Updated pyPP cachefiles.
+    - Fixed a crash with biofluid pipes (https://github.com/pyanodon/pybugreports/issues/409)
+    - Fixed that vonix raising recipes were returning cages.
+    - Added the ability to rename caravans.
+    - Added a caravan manager GUI. See the pyCodex for more information. Huge thank-you to TheGoesen for the awesome PR. (https://github.com/pyanodon/pyalienlife/pull/222)
+---------------------------------------------------------------------------------------------------
+Version: 2.1.26
+Date: 2024-4-13
+  Changes:
+    - Fixed that you could generate infinite landfill by spam placing and replacing the smart farm
+    - Fixed that the collector check area introduced in 2.1.25 was not big enough (https://github.com/pyanodon/pybugreports/issues/461)
+    - Smart farms now properly clean up any wood fences when they are destroyed.
+    - Guano explosives can now be buffed by productivity to match the vanilla recipe. (https://github.com/pyanodon/pybugreports/issues/458)
+    - Fixed that subcritical-water-01 was not localised when pyAE is missing. (https://github.com/pyanodon/pybugreports/issues/445)
+    - Fixed that the alpha dingrits from dingrit turd path 1 could not be used as modules inside the reproductive complex. (https://github.com/pyanodon/pybugreports/issues/452)
+    - Fixed several bugs involved with biofluid vessel underground pipes (https://github.com/pyanodon/pybugreports/issues/437) (https://github.com/pyanodon/pybugreports/issues/409)
+    - Trees now give 2 logs when broken instead of 1.
+    - Fixed that cages were not properly returned for mukmoux, auog, ulric, zungror, & arthurian recipes.
+  Energy drinks:
+    - The energy drink now gives you a linearly decreasing speed instead of a linearly increasing speed. Should be much easier to control.
+    - Removed damage per second from energy drinks.
+    - Removed fire spread from energy drinks.
+    - Max speedup of energy drinks reduced from 40X to 20X.
+  TURD:
+    - Nerfed kickalk turd path 1. Amount of non-dryed kickalk reduced from floor(75%) -> ceil(35%)
+    - Nerfed scrondrix turd path 3 from giving 24x brains to 16x. Also returns 1 less basic circuit.
+    - NOTE: If you already picked kickalk or scrondrix turd, you will have a 5 hour grace period to change them to a diffrent option.
+---------------------------------------------------------------------------------------------------
+Version: 2.1.25
+Date: 2024-3-25
+  Changes:
+    - Fixed that collector mk02-mk04 were not getting reset properly in the smart farm
+---------------------------------------------------------------------------------------------------
+Version: 2.1.24
+Date: 2024-3-24
+  Changes:
+    - Buffed simik scale -> uranium ore atomizer recipe by 5X
+    - Fixed typos in arqad turd descriptions
+    - Added nukes to nuclear carvan crafting recipe. Removed explosive rockets. (only applies when pyAE is installed)
+    - Fixed typos in cadaveric seed separation tech name.
+    - Fixed that guano can't be set as a filter. (https://github.com/pyanodon/pybugreports/issues/412)
+    - Fixed vrauk MK02+ duplication with turd path 2. (https://github.com/pyanodon/pybugreports/issues/406)
+    - Fixed improper pipe connections for simik dens (https://github.com/pyanodon/pybugreports/issues/404)
+    - Added a warning when using the conversion recipes of creature chamber turd path 3 (https://github.com/pyanodon/pybugreports/issues/396)
+    - Fixed certain catalyst outputs not set properly when combined with ulric saddle turd (https://github.com/pyanodon/pybugreports/issues/402)
+    - Fixed missing used ulric mk04 output from ulric gene sample mk04 collection
+    - Fixed misaligned pipe connections for korlex turd path 2 (https://github.com/pyanodon/pybugreports/issues/439)
+    - Changed internal name of "venon-gland" to "venom-gland" (https://github.com/pyanodon/pybugreports/issues/436)
+    - Allowed zipir assisted embryology to use productivity
+    - Fixed that zipir cubs had no uses (https://github.com/pyanodon/pybugreports/issues/432)
+    - Fixed misspelling of genes as "gens" (https://github.com/pyanodon/pybugreports/issues/431)
+    - Fixed yaedols turd path 2 did not return barrels
+    - removed generic sample from bioreserve smart farm recipes
+---------------------------------------------------------------------------------------------------
+Version: 2.1.23
+Date: 2024-3-14
+  Changes:
+    - Fixed that fish oil to tin recipe was being overwritten by fish to tin recipe
+---------------------------------------------------------------------------------------------------
+Version: 2.1.22
+Date: 2024-3-13
+  Changes:
+    - Added a migration to clean any remaining bugged bioport graphics
+    - Fixed misaligned pipe connections for korlex turd path 2 (https://github.com/pyanodon/pybugreports/issues/439)
+    - added nano machine recipes and empty neuromorphic chip to the prod module list
+    - fixed a crash on selecting a T.U.R.D. option
+    - fixed that collector and harvester miners in smart farms wouldnt report correct data to circuit network after new ore was created
+    - adjusted armor battery charge levels
+---------------------------------------------------------------------------------------------------
+Version: 2.1.21
+Date: 2024-2-2
+  Changes:
+    - Fixed ulric man light cone starting from the wrong location. (https://github.com/pyanodon/pybugreports/issues/385)
+---------------------------------------------------------------------------------------------------
+Version: 2.1.20
+Date: 2024-2-2
+  Changes:
+    - Prevented biofluid bots from being affected by belts. https://github.com/pyanodon/pybugreports/issues/392
+    - Fixed crash with mounts. https://github.com/pyanodon/pybugreports/issues/389
+    - Allowed you to convert old unshiny units created from creature chamber turd path 3.
+---------------------------------------------------------------------------------------------------
+Version: 2.1.19
+Date: 2024-2-1
+  Changes:
+    - fixed a typo on the gene lab upgrade (thanks, Arch)
+    - moved limestone boring to chemical science as a peace offering to boldviking to stop breaking things
+---------------------------------------------------------------------------------------------------
+Version: 2.1.18
+Date: 2014-1-24
+  Changes:
+    - fixed that smelter mk02 had an unneeded requirement on py sci 3. shut up it counts as a bug fix
+    - fixed a crash when entering the editor mode while the biopyanoport gui was open
+    - fixed that the biopyanoport could leave broken graphics after being picked up in certain cases
+    - fixed that the sponge path 2 recipe replacements did not allow productivity even though the original recipes allowed it. (https://github.com/pyanodon/pybugreports/issues/372)
+---------------------------------------------------------------------------------------------------
+Version: 2.1.17
+Date: 2024-1-23
+  Changes:
+    - Updated tech tree for recent changes
+---------------------------------------------------------------------------------------------------
+Version: 2.1.16
+Date: 2024-1-23
+  Changes:
+    - Added a color mask for ulric man
+    - Updated Russian locale (by Shadow_Man).
+---------------------------------------------------------------------------------------------------
+Version: 2.1.15
+Date: 2024-1-19
+  Changes:
+    - Reworked mounts. See the pycodex for more information.
+    - Buffed fawogae path 3. No longer replaces the fawogae -> raw coal recipe and instead lets you have both.
+    - Fixed that antelopes had no blood.
+    - Fixed a crash when loading certain old saves. (https://github.com/pyanodon/pyalienlife/pull/223)
+    - To smooth the endgame difficuly spike: Snarer hearts removed from perfect samples (now imperfect samples, ha) replaced with dingrit spikes.
+    - Snarer hearts added to utility science pack. Kevlar removed from utility science pack.
+    - Fixed that composter turd path 1 module bonus did not work. (https://github.com/pyanodon/pybugreports/issues/370)
+    - Stack filter inserters have been deleted. Removed stack filter inserters from sap turd path 2 recipe.
+    - Fixed that chitin -> geothermal water produced at too low temperature for use in energy generation.
+---------------------------------------------------------------------------------------------------
+Version: 2.1.14
+Date: 2024-1-10
+  Changes:
+    - Fixed that choosing a T.U.R.D. gave an error on new save files
+    - Fixed sulfur processing tech unlocking the gas processing unit twice (https://github.com/pyanodon/pybugreports/issues/366)
+    - Nerfed scrondrix path 1. No longer grants bonus cubs
+    - Buffed scrondrix path 2. Multiplies meat by 3x instead of 5x. No more -20% speed downgrade
+    - Nerfed composter path 1. Dried biomass amount reduced 12 -> 4
+    - Fixed improper migrations to new biofluid system causing crashes (https://github.com/pyanodon/pybugreports/issues/367)
+---------------------------------------------------------------------------------------------------
+Version: 2.1.13
+Date: 2024-1-8
+  Changes:
+    - codex recipes no longer allow productivity effects
+    - fix zungrugor and numals not being disabled even when they had no animal modules
+    - fixed that fawogae mk4 and fawogae mk5 were both unlocked at the same science tier (py4)
+    - buffed the fawogae->coal recipe by requiring 2 fawogae inputs instead of 10
+    - added a new recipe for cumene+nickel+arthropod blood into organic solvent
+    - buffed bioprinting by removing primers from the pluripotent stem cells recipes
+    - fixed that bioprinting stage 2 unlocked both mk1 and mk2 of brain printing. mk1 recipe moved down to bioprinting stage 1
+    - moved native flora smart farming down to chemical science
+    - standardized moss+yaedols module speed bonuses to +100% +200% +300% +400%. no more weird floating point building crafting speeds
+    - buffed caravan & aerial caravan speed by 40% in order to compensate for previous update
+    - updated chinese translation (翻译：aotix，基于咸鱼拓展而来。)
+    - added non blocking mode to caravans
+    - fixed a biofluid crash when used with a bigger stack sizes mod
+    - added a new atomizer recipe to convert chitin into geothermal water
+    - fixed organization issues in the pyAL recipe tab
+    - increased blood usage in blood meal recipe from 15 to 100. reduced fiberboard requirement from 2 to 1
+  TURD:
+    - added T.U.R.D unselect infinite tech to allow the indecisive to revert a single T.U.R.D selection
+    - added the option to unselect T.U.R.D paths for free once the next 10 hours after an update if you've chosen a path that got changed
+    - added a new T.U.R.D: the composter T.U.R.D. why is it unlocked at military science? don't ask too many questions
+    - buffed all three paths of bioprinter T.U.R.D
+    - buffed all three paths of rennea T.U.R.D
+    - buffed all three paths of arthurian T.U.R.D (path 1: abacus crafting time halfed, prod allowed in abacus recipe, prod module boost increased 15% -> 25%) (path 2: now also removes bedding from egg recipes & speeds egg recipes by 2x) (path 3: agar amount increased from 2 -> 5)
+    - buffed atomizer T.U.R.D path 2; cognition-osteochain requirement reduced from 5 -> 2
+    - buffed sap T.U.R.D path 2 to give resveratrol instead of cellulose
+    - buffed paths 1&2 of moondrop T.U.R.D. path 1 output multipler increased from 10% to 20%. path 2 oxygen output increased 30->40. path 2 recipe time decreased 15s -> 8s. path 2 lamp recycle chance increased 50% -> 75%
+    - buffed all three paths of moss T.U.R.D (chlorinated water is effected by productivity, path 2 gives 10% stone back as gravel, path 3 refined syngas recipe is now usable)
+    - added creature chamber T.U.R.D (avalible at py science pack 2) credit: soren
+    - reworked scrondrix T.U.R.D path 1 & 2
+    - reworked kicalk T.U.R.D path 1
+    - fixed that tuuphra T.U.R.D path 2 would just softlock you. lol
+---------------------------------------------------------------------------------------------------
+Version: 2.1.12
+Date: 2023-11-22
+  Changes:
+    - added empty barrel to sugar->wax recipe
+    - fixed 2.1.11 migration crash caused by not installing pyAE
+    - moved wax to empty comb recipe from arqad 2 to arqad 1 tech
+---------------------------------------------------------------------------------------------------
+Version: 2.1.11
+Date: 2023-11-21
+  Changes:
+    - fixed crash with 2.1.10 migration
+    - fixed that the arqad used comb recycling recipe was not unlockable by research
+    - fixed that moondrop and bhoddos turds weren't reset properly on migration
+---------------------------------------------------------------------------------------------------
+Version: 2.1.10
+Date: 2023-11-21
+  Changes:
+    - removed ralestia mk1 recipe. all ralesia recipes now require hydrogen
+    - added decentralised PyPP cache file
+    - Removed tar, aromatics, glycerol, oleochemicals, depolymerized organics, ethanol, fish oil, liquid manure, black liquor, and tall oil from compostables list.
+    - fixed multiple misspellings
+    - fixed reproductive complex mk1 was not rotatable when other mks were rotatable (https://github.com/pyanodon/pybugreports/issues/330)
+    - Prevented caravans & flying caravans from being boosted by ground tiles
+    - Allowed vessel, vessel to ground, and floating biopyanoport to be placed on the same location as belts, pipes, or rail
+    - Fixed that dingrit mk2,mk3,mk4 module recipes were not outputting any empty cages
+    - Moved all aerial turbine code to pyAE
+    - fixed digosaurus being recorded in kill statistics
+    - caravans no longer collide with other caravans
+    - fixed crash when mixing oculas and factorissimo 2 (https://github.com/pyanodon/pybugreports/issues/336)
+    - removed unused xyhiphoe blood prototype (https://github.com/pyanodon/pybugreports/issues/341)
+    - fixed the logistic station to display units in megawatts instead of milliwatts
+    - fixed that fawogae spores name did not have mk numbers
+    - fixed nuclear caravans (https://github.com/pyanodon/pybugreports/issues/334)
+    - fixed reproductive complex sometimes eating your modules (https://github.com/pyanodon/pybugreports/issues/322)
+    - changed the item description for navens (https://github.com/pyanodon/pybugreports/issues/308)
+    - moved the arqad used comb recycling recipe from arqad stage 2 to arqad stage 1
+    - added new recipes for creating wax from sugar and honey
+    - updated the locale for caravan gui to better explain what the actions do
+    - fixed duplicate turd recipes in YAFC integration (https://github.com/pyanodon/pybugreports/issues/331)
+    - added a very nice, very safe, very healthy effect when drinking an energy drink
+  Bhoddos:
+    - bhoddos chain was completely reworked. previously this fungus suffered from 'lack of identity'. its changed to be a biological version of a fission reactor
+    - added nuclear reactor to bhoddos culture building recipe
+    - removed fuel rods from bhoddos recipes
+    - the bhoddos machine now consumes fuel rods directly. no longer requires electricity
+    - changed item & tech descriptions for bhoddos
+    - fixed the speed bonus of bhoddos modules to match the pattern of 1,2,3,4 (previously 1, 1.25, 1.5, 1.75)
+    - reworked bhoddos turd path 1 to cause nuclear explosions every 2 hrs. high risk high rewards
+    - reworked bhoddos turd path 2 to increase fuel rod energy usage with the benefit of plutonium oxide recycling
+    - reworked bhoddos turd path 3 to allow ZI(Zero Input) of sporopollenin and fungal substrate
+  TURD:
+    - fixed crash when opening TURD when pyAE is not installed
+    - removed /view_turd_selections
+    - buffed moondrop turd path 1 speed increase from 10% to 20%
+    - reworked moondrop turd path 2
+    - added a 100% energy penalty to moondrop path 3
+---------------------------------------------------------------------------------------------------
+Version: 2.1.9
+Date: 2023-9-4
+  Changes:
+    - fixed caravans
+---------------------------------------------------------------------------------------------------
+Version: 2.1.8
+Date: 2023-9-3
+  Changes:
+    - fixed that crafting ingredients could sometimes be deleted when removing modules in a farm building
+    - fixed that whenever your ulric transformation expired it would reset all connected caravan schedules
+    - added fallback icon sprites for vessel to ground (https://mods.factorio.com/mod/pyalienlife/discussion/64c80a8ae2f20be03aaa0264)
+    - removed caravan map tags. this results in a 15x UPS improvement. for some reason that API call is extremely laggy
+    - fix crash with farm buildings & deconstruction planner (https://mods.factorio.com/mod/pyalienlife/discussion/64d40bef94481fe7fb916810)
+    - fixed that recombinant-ery-2 was too fast. 13sec -> 120sec (https://github.com/pyanodon/pybugreports/issues/313)
+    - fixed that recombinant-ery-3 did not allow prod when recombinant-ery-1 and recombinant-ery-2 allowed it. (https://github.com/pyanodon/pybugreports/issues/313)
+    - fixed that vonix mk2 and mk3 module recipes were negative loops. (https://github.com/pyanodon/pybugreports/issues/312)
+    - fixed that certain mk2 mk3 spore collector recipes were worse than the mk1 recipes. no longer % based (https://github.com/pyanodon/pybugreports/issues/311)
+    - fixed that "bone improved simik" recipes didn't actually give any bones (https://github.com/pyanodon/pybugreports/issues/309)
+    - blocked all scriped entities from working with picker dollies (https://github.com/pyanodon/pybugreports/issues/300)
+    - remove duplicated items from pyHT (ralesia, fertilizer) (https://github.com/pyanodon/pybugreports/issues/303)
+    - added a new guano based fertilizer recipe
+    - added land animals mk05 tech. contains all the missing animal mk04 machines
+    - fixed that ulric transformation would delete logistic requests and inventory filters (https://github.com/pyanodon/pybugreports/issues/305)
+    - big nexelit mines is now a hidden recipe. use digosaurus instead
+    - added cellulose from fiber to allowed prod list
+  TURD:
+    - auog path 2 is now unethical
+    - fish path 2 now can improve your hydrolysate production
+    - slaughterhouse turd path 1 no longer buffs photophores. moved to path 2
+    - tuuphra path 3 now gives 2x output
+---------------------------------------------------------------------------------------------------
+Version: 2.1.7
+Date: 2023-7-27
+  Changes:
+    - fixed a crash with ulric infusion when used in combination with certain inventory size increasing mods
+    - fixed crash with 2.1.6 migration when migrating from pre-TURD saves
+    - fixed that turing into an ulric would reset all connected caravan schedules
+    - fixed that you could skip cadaveric-arum-mk03 when seeding cadaveric-arum-mk04
+---------------------------------------------------------------------------------------------------
+Version: 2.1.6
+Date: 2023-7-25
+  Changes:
+    - added gobachov, huzu, and chorkok. new creatures that can help with your fluid logistics. think of a biological alternative to pyanobots
+    - added guano. a valuable waste product. used in manure, explosives, nitrous oxide, and worker food mk3.
+    - update chinese translation. credit sdqwo
+    - added alt mode support to see what the ocula is carrying
+    - allow many entities to work with the upgrade planner
+    - added a 5th tier of domestication tech.
+    - added circuit connection to Harvester (credit: JStMorgan).
+    - made vatbrain cartridge mk2,mk4 a bit more expensive to craft
+    - moved workers food recipe from domestication tech to starch tech
+    - moved fish food recipe from fish mk1 to fish mk2
+    - allow productivity in workers food mk1, mk2, mk3
+    - rewrote the wiki page for plant/animal/fungi farming
+  TURD:
+    - TURD beacons & modules are now avalible in factory planner/helmod
+    - reworked sap turd to be more interesting. if you already have sap turd selected it will automatically unselect. choose something new!
+    - yaedols turd wastewater buffed 1->5. spores nerfed 12->4.
+    - reworked seaweed turd path 2. previously it was +15% productivity. now it can add a new use for slacked lime
+    - fixed that dingrits turd path 1 was giving too much productivity. 400% -> 40%
+    - fixed that the auog food turd upgrade did not allow for productivity when the base recipe did
+    - fixed that the wood turd's "fiber-dry-storage-2" recipe was much slower than intended. 24sec -> 6sec
+    - increased the number of saddles from ulric path 2 by 10x. reduced speed bonus from 30% -> 15%
+    - buff fish turd path 3
+    - fix green circuit duplication glitch caused by scrondrix path 3
+  Caravans:
+    - allowed caravans to walk on inserters
+    - removed path caching from land-based caravans. this hurt UPS a bit, but they will respond better to changes in the environment. upgrade to aerial caravans for better UPS
+    - added new action to caravans: "Collect all autotrash". This will extract all items from your player's autotrash. Combine this with oculas for an infinite range logistic system.
+    - caravans will now have higher priority based on when they arrive at a destination. previously it was based on the order when the caravan was built
+    - increased aerial caravan inventory size 60 -> 90. moved from py2 to chemical science
+    - fixed that caravans using the "fill cargo action" would count as full even if stacks only had 1 item. now all stacks need to be at max stack size
+    - zoology tech now adds +20 logistic trash slots.
+    - fixed extreme high fuel buffer size. reduce stack size of gastrocapacitor 50->10. aerial caravan fuel size 4->2. standard & nuclear caravan fuel size 2->1
+    - reduce stack size of workers food mk1, mk2 from 50->10
+  Bugfixes:
+    - fixed an ocula crash with the trainsaver mod
+    - fixed that the quality cottongut food was referencing moondrop in the item tooltip even though it had no moondrop in the crafting recipe
+    - fixed that thikats and workodile where showing up in kill statistics
+    - fixed the blood upgraded slaughter recipe for vrauks shows arthropod blood in the recipe icon, even though it produced formic acid
+    - fixed that oculas would not consider your cursor stack when delivering items
+    - fixed that oculas were rendering on the map twice.
+    - fixed that logistic stations would always flash a red "no power" icon. energy usage increased 1mW -> 10mW
+    - fixed that the symbiosis technology had no prereqs
+    - fix misspelling of aggressive in zungror techs
+    - fixed that guts, meat, worker food ect did not show in production stats for caravans and digosaur
+    - fixed that botanical nursery mk02,mk03,mk04 was unlocked by both mining machines & botany techs. now only botany
+    - fixed that ulric corral was unlocked twice from ulric tech
+    - fixed that the lab-instrument-2 didn't use productivity modules when the t1 recipe allowed it.
+    - fix crash casued by AL 2.0.7 migration
+    - fixed an auog duplication bug caused by productivity modules in the ablaze auog recipe
+---------------------------------------------------------------------------------------------------
+Version: 2.1.5
+Date: 2023-6-23
+  Changes:
+    - increased speed of oculas by 60%
+    - oculas are now visible on the map
+    - fix softlock caused by TURD data array path 3
+    - added the mutagenic infusion
+    - biofactory turd moved from chemical science -> py science 3
+    - added flag not-colliding-with-itself to caravans
+    - fixed a crash with the digosaurus GUI
+---------------------------------------------------------------------------------------------------
+Version: 2.1.4
+Date: 2023-4-17
+  Changes:
+    - fixed crash with data array when pyalternative energy wasnt active
+---------------------------------------------------------------------------------------------------
+Version: 2.1.3
+Date: 2023-4-16
+  Changes:
+    - readded py science packs to diet beacon in the right mod
+---------------------------------------------------------------------------------------------------
+Version: 2.1.2
+Date: 2023-4-16
+  Changes:
+    - space-dingrits only give 1 snarer-heart instead of 10
+    - snarer-heart recipe moved to slaughterhouse (from genlab)
+    - fixed that dingrits building was reaching +32767% speed cap with mk4 or mk5 modules
+    - fixed crash when pyHT wasn't active
+    - change dry carbonfiber recipe to be made in the evaporator instead of the washer
+    - added a new action to caravans and aerial caravans: filtered dropoff.
+    - nerfed arqad codex recipe to only require 1 codex and bee sample down from 2.
+  TURD:
+    - reworked dingrits path 2. now buffs snarer hearts instead of blood,meat,brains,ect
+    - fixed a wax duplication glitch with arqad turd path 1
+    - fixed several grammar bugs in TURD descriptions
+    - fixed that simik 2 path 1 was producing more barrels and consumed
+    - fixed that auog-food and denatured-seismitite TURD recipes did not allow prod, even though the unupgraded recipe allowed it
+    - buffed arqad path 2 productivity from 3% to 5%
+    - buffed data array path 3. this path now allows an alt recipe for solar panels mk1
+    - buffed fast wood forestry path 2. gives +1 wood (20->21)
+---------------------------------------------------------------------------------------------------
+Version: 2.1.1
+Date: 2023-3-29
+  Changes:
+    - Buffed vrauks TURD path 1
+    - Buffed vonix TURD path 1
+---------------------------------------------------------------------------------------------------
+Version: 2.1.0
+Date: 2023-3-28
+  Changes:
+    - Re-added the technological upgrade and research device
+    - All RC recipes no longer have parents an inputs/output (does not effect vonix, arqad, xeno, trit, cottongut)
+    - Caravan can now walk over pipes and electric poles
+    - Fix ocula crash in multiplayer
+    - Digosaurus now supports ore.infinite_resource
+    - Removed creature chamber zungror raising recipes
+    - Removed duplicate sap tree mk2-4 recipes
+    - Added cages to the output of vonix raising recipes
+    - Bhoddos, sap, grod, arum, seaweed, moondrop, cridren, tree, ralesia module speed bonus nerfed to match other modules (+100%). Building base speeds increased to compensate
+    - Productivity modules changes removed. *see pycoalprocessing for more info
+    - New recipe subgroup for phytomining
+    - Added map tags for aerial turbines
+    - Fixed #251 https://github.com/pyanodon/pybugreports/issues/251
+    - Labs are no longer affected by speed beacons. Use vatbrains instead.
+    - Growth hormones and antiviral recipe moved to research center (from vatbrain)
+    - Metastable quasicrystal recipe moved to PA (from vatbrain)
+    - New icon for navens spore mk2
+    - Reduced audio volume for advanced foundry
+    - Fixed that guar gum plantations had extreme high crafting speeds. 964x -> 16x @mk4
+    - Updated Chinese translation
+    - Updated Russian translation
+    - Updated wiki page for digosaurs
+    - Reduced biosample amount in caravan recipe
+    - Added new recipes for tree modules mk2, mk3, mk4
+    - Blocked productivity in RNA, antivirals, BMPs, growth factor, orexigenics, and recA
+    - Add alternate recipe for recA
+---------------------------------------------------------------------------------------------------
+Version: 2.0.10
+Date: 2023-2-3
+  Changes:
+    - Fixed that phadai and xyhiphoe chains were net negative
+    - Fixed crash with the crafting combinator mod
+    - Fixed that digosaurs products did not show up in the production tab
+    - Fixed that digosaurs minable proxy was showing up in the kills tab
+    - Fixed that caravans could not pickup science packs or other items with data
+    - Fixed that caravans did not delete their map tag when being mined
+    - Fixed that vatbrain was affecting all entites, instead of just labs
+---------------------------------------------------------------------------------------------------
+Version: 2.0.9
+Date: 2023-1-31
+  Changes:
+    - Reproduction complex now has the same gui as the slaughterhouse
+    - Slaughterhouse gui can now be closed with E or ESC
+    - workers-food stack size nerfed from 100->50
+    - Reordered recipe subgroups
+    - Added xenogenic-cells to moss mk2 recipe
+    - Added big muscular crocodile
+    - Sex machine is now louder
+    - Improved animal slaughterhouse recipes now only output the main ingredients
+    - Added nex plates to chemical science recipe
+    - Increased nex plate amount in biobattery, resveratrol, nexelit-power-pole, and decalin
+    - Added compost biomass amount to some tooltips
+    - Radius visualization for smart farms
+    - My body is stone. My voice, fire. The earth trebmles to my very presence. I am a god in human flesh. Despair, ye mortals
+  Bugfixes:
+    - Slaughterhouse gui no longer crashes in multiplayer
+    - Fixed that RC could craft without modules
+    - Locale fix for zungror, dhilmos
+    - Fix animation for worms
+    - Allowed walking and driving on bioreserve collectors
+    - Fix vrauk paddock mk4 having too many module slots
+  Caravan:
+    - Fixed crash when picking caravan destination in some cases
+    - Fix caravan GUI becoming unusable if the player dies/disconnects/etc with it open
+    - Fixed that caravans could be opened from anywhere on the map
+    - Fixed caravan collision masks
+    - Increased selection priority of caravans
+    - Carrot on a stick now works on the map view
+    - Caravans now have a max wander distance
+    - nerfed action values of brains and auog food
+    - caravans are much more visible on the map
+    - Caravan GUI can now be opened with an item in your cursor
+---------------------------------------------------------------------------------------------------
+Version: 2.0.8
+Date: 2023-1-5
+  Changes:
+    - Removed xenogenic-cells from moss mk2 recipe
+    - Fixed crash when starting a new game
+---------------------------------------------------------------------------------------------------
+Version: 2.0.7
+Date: 2023-1-5
+  Changes:
+    - Added a new way to get mk2, mk3, mk4 versions of animal modules
+    - Reorganized some of the recipe subgroups
+    - updated thikats graphics+recipe
+    - caravans are now immune to biters and trains
+    - caravans have a new action "circuit condition"
+    - caravans can navigate forests with 100% reliability
+    - UPS improvement for caravans
+    - added a wiki page for digosaurus and thikats
+    - fixed crash with nuka caravan
+    - fixed graphical issue with the "add-action" button for caravans
+    - farm buildings now work with nanobots
+    - error icons on farm buildings now flash
+    - UPS improvement for farm building checking
+    - Fixed that plant/animal modules could be used in the composter
+    - Fixed some unknown key errors
+    - Updated item icons for guar, navens spore, yaedols spore, fawogae spore, kicalk-seeds, arqad-egg-nest-mk03, grod seeds
+    - Digosaurus items are now modules
+    - Fixed that any item could be used as digosaurus food
+    - Fixed crash with smart farm on a diffrent surface
+    - Fixed smart farm crash when used on a diffrent surface
+    - Smart farm bioreserve output is now 20x higher
+    - Fixed phadai stage 3/4 breeding being worse than stage 1/2
+    - Auog and dingrit generators now have low output priority than pYAE renewables
+    - Arqad queen is no longer craftable in the creature chamber
+    - Improved arqad egg and nest recipes for arqad stage 2 and 3
+    - Reduced # of arqads in arqad egg stage 2 recipe from 8 to 7
+---------------------------------------------------------------------------------------------------
+Version: 2.0.6
+Date: 2022-12-20
+  Changes:
+    - readded oculua
+    - added thikats
+    - made aerial caravan and nukavan cheaper
+    - buffed caravan HP. 825->3125
+    - meat and guts can now be used as digosaurs food
+    - caravan can now insert directly into cargo wagons. "item count" function is still only for outposts
+    - removed to be removed text on tailings recipe for nexelit
+    - fix crash with abandoned ruins mod
+    - dig site no longer shows as a electric producer
+    - added a tips-and-tricks menu for caravans
+---------------------------------------------------------------------------------------------------
+Version: 2.0.5
+Date: 2022-12-19
+  Changes:
+    - added digosaurus. new mining creature that can gather nexelit.
+    - caravan rework.
+    - add missing py sci 1 pack to crusher 2 tech.
+    - fixed several techs that were missing science packs based on prereqs.
+    - fixed crafting times on a number of rendering recipes.
+    - fixed graphic error and crash in slaughterhouse gui.
+    - readded caravan and nukavan.
+    - increased energy usage on mk01 of antelope encloser, auog paddock, biofactory, compost plant, cridren encloser,dhilmos pool, dingrit pack, fawogae plantaion, fast wood forestry, genlab, grod swamp, tuuphra plantation, ulric corral, xyhiphoe pool, kmauts encloser mk01-mk04, smart farm, mukmoux pasture mk01-mk04, vonix den mk01-mk03, zungror lair mk01-mk03, fluid drill mk02-mk04
+---------------------------------------------------------------------------------------------------
+Version: 2.0.4
+Date: 2022-11-29
+  Changes:
+    - added steel furnace to basic oxygen furnace and casting unit mk01.
+    - fixed that lab could have farming modules in it.
+---------------------------------------------------------------------------------------------------
+Version: 2.0.3
+Date: 2022-11-28
+  Changes:
+    - balance to vrauks.
+    - tweak to pelt processing.
+    - added love shack to farm disable script so it only works when you have modules.
+    - playing with auog and mukmoux poop.
+    - added moondrop, ralesia, veadols, fish, navens, xyhiphoe, grod, guar, kitchen sponge, yotoi breeding.
+    - tweaks to zipir.
+    - vrauks raising nerfed.
+    - reduced seaweed noise.
+    - tweaks to scrondrix raising.
+    - sllow ulric potty breaks.
+    - removed unused caravan controller.
+    - disabled unused techs.
+    - added circuit connections to collectors.
+    - added rendering tired slaves.
+---------------------------------------------------------------------------------------------------
+Version: 2.0.2
+Date: 2022-11-03
+  Changes:
+    - reduced output of moss mk2-mk4.
+    - added russian translation.
+    - fixed that py science packs didnt work with disco science.
+    - moved milk barreling and unbarreling from assembling machine to barreling machine.
+    - added missing caged vrauks to arqad rasing recipe.
+    - added mukmoux manure recipes.
+    - removed manure from mukmoux bredding recipes.
+    - removed cage probability from vrauks and increased output on most recipes.
+    - removed the poo from auog pup breeding.
+    - added aoug manure recipes.
+---------------------------------------------------------------------------------------------------
+Version: 2.0.1
+Date: 2022-10-20
+  Changes:
+    - doubled the number of korlex, mukmoux, and ulric in thier respective breeding recipes from 1 to 2.
+    - removed free stuff debug recipes.
+    - fixed that sap made everything go brrrrrrrrrrr
+    - slight speed increase to love shack.
+    - a number of module breeding recipes moved to reproductive complex
+    - py drive re added.
+    - reproductive complex now requires modules.
+    - adjustments to all farming modules in relation to reproductive complex getting modules
+    - moved manure to oil from shale oil tech to light oil mk01 tech
+---------------------------------------------------------------------------------------------------
+Version: 2.0.0
+Date: 2022-10-14
+  Changes:
+    - all the animals got loose and there was carnage everywhere.
+---------------------------------------------------------------------------------------------------
+Version: 1.12.4
+Date: 2021-03-18
+  Changes:
+    - Another fix for a related crash from the last one.
+---------------------------------------------------------------------------------------------------
+Version: 1.12.3
+Date: 2021-03-17
+  Changes:
+    - Fixed a crash caused by the fix in 1.12.2 for the crash in 1.12.1. code should only run once after first time you load the save after the change and never again.
+---------------------------------------------------------------------------------------------------
+Version: 1.12.2
+Date: 2021-03-16
+  Changes:
+    - Fixed a save load error caused by turd changes in 1.12.1.
+---------------------------------------------------------------------------------------------------
+Version: 1.12.1
+Date: 2021-03-16
+  Changes:
+    - Disabled non working upgrade techs til fix is ready for them.
+    - Modified scripts to stop duplicating upgrade bonuses on updates.
+---------------------------------------------------------------------------------------------------
+Version: 1.12.0
+Date: 2021-02-05
+  Changes:
+    - fixed crash when pyhightech isnt active related to cottongut utility science needing intelligent unit.
+    - Doubled Destabilized toxirus return from satilite.
+---------------------------------------------------------------------------------------------------
+Version: 1.11.11
+Date: 2021-02-02
+  Changes:
+    - Updated Russian Locale.
+    - Moved some recipes to other places to get rid of the fluids tab.
+    - Cottongut utility science fix.
+---------------------------------------------------------------------------------------------------
+Version: 1.11.10
+Date: 2021-01-26
+  Changes:
+    - Fixed Recombinant erythropoietin alternative recipe.
+    - Changed Denatured seismite at production level of cottonguts.
+---------------------------------------------------------------------------------------------------
+Version: 1.11.9
+Date: 2021-01-25
+  Changes:
+    - Fixed antiviral duplicates.
+---------------------------------------------------------------------------------------------------
+Version: 1.11.8
+Date: 2021-01-24
+  Changes:
+    - Added alternative recipes for substances that makes improved animals.
+    - Added denaturated seismite to gene transfer agent.
+    - If played with pyHT, Harmonic absorbers now requieres negasium.
+---------------------------------------------------------------------------------------------------
+Version: 1.11.7
+Date: 2021-01-23
+  Changes:
+    - Fixing soft lock of py science requireing chemical science to unlock a needed item
+---------------------------------------------------------------------------------------------------
+Version: 1.11.6
+Date: 2021-01-23
+  Changes:
+    - Added russian locale.
+    - Moved depolymerized organics from biotech 2 to biotech 1.
+    - Added subcritical water recipe to biotech 1.
+    - Replaced alien sample 2 with alien sample 1 in yaedols sample.
+    - Added paragen and solidified sarcorus to py science pack.
+    - Removed py science pack from cottongut mk2 tech.
+    - Moved pressured water recipe from fusion 1 to coal processing 1.
+    - Added Limno Circulation Cluster to prefect alien samples.
+    - Added glow effects to several entitys.
+---------------------------------------------------------------------------------------------------
+Version: 1.11.5
+Date: 2021-01-20
+  Changes:
+    - Fixed a deadlock.
+    - Increased phytoplankton consuption on primers.
+---------------------------------------------------------------------------------------------------
+Version: 1.11.4
+Date: 2021-01-20
+  Changes:
+    - Changed from Navens to Yeadols in flavonoids recipe.
+    - Added Zymogens to adam-42 gen recipe.
+    - Quality Phagnot food now uses yotoi-fruit.
+    - Microcin J25 now requieres Navens.
+    - Perfect samples now requieres geostabilization tissue.
+    - Alien Enzymes now needs zymogens.
+---------------------------------------------------------------------------------------------------
+Version: 1.11.3
+Date: 2021-01-19
+  Changes:
+    - Fixed kicalk plantation not set to the correct crafting speed.
+    - Reduced research center mk1-mk4 crafting speed.
+    - Removed tree seedling from start and added to botany mk1 tech.
+---------------------------------------------------------------------------------------------------
+Version: 1.11.2
+Date: 2021-01-17
+  Changes:
+    - Fixed turd menu not working.
+    - Fixed that turd speed bonuses for farms didnt account for famr modules and was far to small to be useful.
+---------------------------------------------------------------------------------------------------
+Version: 1.11.1
+Date: 2021-01-08
+  Changes:
+    - Fixed that space science couldnt be made without pyhightech being enabled.
+    - Fixed bug that game wasnt being finished with completion of space science in quantum computer. win condition has been moved and unified for both rocket and quantum computer based space science to require 1 space tech to be researched.
+    - Added arthropod blood to organic solvent recipe.
+    - Reduced trit pup matureing 1 output from 20 to 10.
+    - Added catalyst amount to cage output from recipes will productivity from turd.
+    - Corrected locale of cntl to Ctrl.
+---------------------------------------------------------------------------------------------------
+Version: 1.11.0
+Date: 2021-01-05
+  Changes:
+    - Removed space science from satellite. now satellite launch returns item needed in quantum computer space science.
+    - Removed debugging log statements.
+---------------------------------------------------------------------------------------------------
+Version: 1.10.9
+Date: 2021-01-03
+  Changes:
+    - Fix invalid entity crash.
+---------------------------------------------------------------------------------------------------
+Version: 1.10.8
+Date: 2021-01-03
+  Changes:
+    - Fixed error with farms not being disabled when they dont contain modules.
+    - Fixed that barrels of fluids and empty barrels would receive productivity from turd upgrades.
+---------------------------------------------------------------------------------------------------
+Version: 1.10.7
+Date: 2021-01-01
+  Changes:
+    - Fixed crashed with invalid enitity.
+    - Added needed module effects that was missing some for upgrade techs to work.
+---------------------------------------------------------------------------------------------------
+Version: 1.10.6
+Date: 2020-12-30
+  Changes:
+    - Migration for turd system to fix missing data in save files.
+---------------------------------------------------------------------------------------------------
+Version: 1.10.5
+Date: 2020-12-30
+  Changes:
+    - Removed duplicated gui code that was crashing game attempting to open the T.U.R.D.
+---------------------------------------------------------------------------------------------------
+Version: 1.10.4
+Date: 2020-12-29
+  Changes:
+    - Added check for pyhightech before adding silicon and clay to molds.
+---------------------------------------------------------------------------------------------------
+Version: 1.10.3
+Date: 2020-12-28
+  Changes:
+    - Fix crashed from turd gui master frame missing.
+---------------------------------------------------------------------------------------------------
+Version: 1.10.2
+Date: 2020-12-27
+  Changes:
+    - Fix error cuased by an undotted I.
+---------------------------------------------------------------------------------------------------
+Version: 1.10.1
+Date: 2020-12-27
+  Changes:
+    - Fix error with on_robot_built event
+---------------------------------------------------------------------------------------------------
+Version: 1.10.0
+Date: 2020-12-27
+  Changes:
+    - Added TURD.
+    - Added bhoddos breeding.
+    - This is the final content update to pyal during the pyal development period.
+---------------------------------------------------------------------------------------------------
+Version: 1.9.13
+Date: 2020-11-24
+  Changes:
+    - Updated to factorio version 1.1.
+---------------------------------------------------------------------------------------------------
+Version: 1.9.12
+Date: 2020-11-20
+  Changes:
+    - Changed arqad 1 wax recipe to give empty honeycombs and moved honeycomb melting recipe to arqad 1.
+    - Add wax mold to the casting recipes.
+---------------------------------------------------------------------------------------------------
+Version: 1.9.11
+Date: 2020-11-17
+  Changes:
+    - Buffed manure bacteria
+---------------------------------------------------------------------------------------------------
+Version: 1.9.10
+Date: 2020-11-16
+  Changes:
+    - Removed py science pack from advanced mining facilities processing to fix py science deadlock.
+---------------------------------------------------------------------------------------------------
+Version: 1.9.9
+Date: 2020-11-16
+  Changes:
+    - Removed py science pack from molybdenum processing to fix py science deadlock.
+---------------------------------------------------------------------------------------------------
+Version: 1.9.8
+Date: 2020-11-14
+  Changes:
+    - Fix deadlock in arqad 2 tech due to good alien sample -> DNA polymerase -> arqad honey locked behind arqad 2 tech.
+    - Added migration to update tech and recipes for arqad 2 deadlock.
+---------------------------------------------------------------------------------------------------
+Version: 1.9.7
+Date: 2020-11-13
+  Changes:
+    - Fixed slaugtherhouses.
+---------------------------------------------------------------------------------------------------
+Version: 1.9.6
+Date: 2020-11-13
+  Changes:
+    - Fixed bioreactors by adding one more input pipe.
+---------------------------------------------------------------------------------------------------
+Version: 1.9.5
+Date: 2020-11-13
+  Changes:
+    - Added Simiks.
+    - Added arqad honey chain.
+    - Fixed a deadlock in phytomining.
+    - Fixed some upgrade crashing when pyht is disabled.
+    - Added new model to the Nukavan.
+    - Balances in filtration media.
+    - Moondrop fixes in auto recipes.
+    - Buffed animal-based electric generators.
+    - Added Arthurian and Auog breeding program.
+---------------------------------------------------------------------------------------------------
+Version: 1.9.4
+Date: 2020-10-24
+  Changes:
+    - Fixed crash cuased by cooling system item subgroup needing pyhightech active.
+---------------------------------------------------------------------------------------------------
+Version: 1.9.3
+Date: 2020-10-08
+  Changes:
+    - Fixed Yotoi aloe ingredient count.
+    - Fixed tuuphra needing good alien samples.
+    - Fixed zipir low saline requirement.
+    - Added hyaline to bone printing.
+    - Added collagen to hyalie recipe.
+---------------------------------------------------------------------------------------------------
+Version: 1.9.2
+Date: 2020-10-03
+  Changes:
+    - Fixed crash when attempting to place an entity.
+    - remove outdated entity property that doesnt do anything anymore.
+    - updated ore gen code to current standard.
+---------------------------------------------------------------------------------------------------
+Version: 1.9.1
+Date: 2020-10-03
+  Changes:
+    - Fixed error antelope not being placable.
+    - fixed crash with caravan when not having both start and end points set up.
+    - added bio oil combustion mix recipe.
+    - added rubber stopper from rubber recipe.
+    - several adjustments and balance changes to cottonguts. still work in progress.
+    - update to factorio version 1.0.
+---------------------------------------------------------------------------------------------------
+Version: 1.9.0
+Date: 2020-07-29
+  Changes:
+    - Fixed error with trees not droping sap or sap seeds.
+    - Balanced bio-oil to use less quartz.
+    - Fixed that new hydrogen chloride recipe was overriding a different recipe with the same name.
+---------------------------------------------------------------------------------------------------
+Version: 1.8.8
+Date: 2020-07-26
+  Changes:
+    - Added migration to update recipes
+---------------------------------------------------------------------------------------------------
+Version: 1.8.7
+Date: 2020-07-26
+  Changes:
+    - Rebalanced biomass fuel value.
+    - Added biomass processing chains.
+    - Fixed bug with rocks not having moss.
+    - Added Ulric Mutagenic Infusion.
+    - Cottongut science adjustments.
+    - Petri dish moved over to molten glass system.
+    - Adjustements to recipes using hot air to be inline with new system.
+---------------------------------------------------------------------------------------------------
+Version: 1.8.6
+Date: 2020-07-02
+  Changes:
+    - Fixed error related to molten glass fluid not existing
+---------------------------------------------------------------------------------------------------
+Version: 1.8.5
+Date: 2020-07-02
+  Changes:
+    - Fixes on advanced recipes and pesticides
+    - Moved polynuclear-ganglion and dimensional-gastricorg back to nanocondria and made nanocondria now unlock without yellow tech.
+---------------------------------------------------------------------------------------------------
+Version: 1.8.3
+Date: 2020-06-28
+  Changes:
+    - Fixed missing dingrit.
+---------------------------------------------------------------------------------------------------
+Version: 1.8.2
+Date: 2020-06-28
+  Changes:
+    - Fixed crash when placing any building.
+---------------------------------------------------------------------------------------------------
+Version: 1.8.1
+Date: 2020-06-28
+  Changes:
+    - Balanced Xyhiphoe
+    - Added Pesticides
+    - Fixed pY Logistic Station
+    - Fixed Ocula
+    - Dingrido now consumes less and are more maneuverable.
+    - Tweaks for glass
+    - Pyphoon bay speed up.
+    - Locale changes
+---------------------------------------------------------------------------------------------------
+Version: 1.8.0
+Date: 2020-06-15
+  Changes:
+    - Release problem
+---------------------------------------------------------------------------------------------------
+Version: 1.7.9
+Date: 2020-06-15
+  Changes:
+    - Fixed kmauts in slaughterhouse.
+    - Fixed Xyhiphoe double food recipe.
+    - Fixed bioprinter speed.
+    - Fixed load order issues.
+    - Disabled prod modules in fungi substrate recipes.
+---------------------------------------------------------------------------------------------------
+Version: 1.7.8
+Date: 2020-06-14
+  Changes:
+    - Fixed pyHT loading errors.
+    - Added biomass to the wiki.
+    - Balances on Arquad's recipes.
+    - Added pY Logistic Center.
+    - Balances in several fungi recipes.
+    - Added rennea breeding program.
+    - Balances in phagnot food.
+    - All fungi substrates now return petri-dishes.
+    - Clean up tons of lines of coding.
+    - Balanced moss recipes.
+    - Cages now are cheaper.
+    - Several biomass balances.
+    - Fixed typos.
+    - Fixed sap and icon layering issue.
+    - Balances on bioprinting.
+    - Balances on cottongut red science.
+    - Balanes on plasmids.
+---------------------------------------------------------------------------------------------------
+Version: 1.7.7
+Date: 2020-05-29
+  Changes:
+    - Fix sap recipes set to the wrong machine.
+---------------------------------------------------------------------------------------------------
+Version: 1.7.6
+Date: 2020-05-28
+  Changes:
+    - Revert back some biomass stuff. Food, by the way will still needing guar.
+---------------------------------------------------------------------------------------------------
+Version: 1.7.5
+Date: 2020-05-28
+  Changes:
+    - Add log recipes to tree module limitation list
+---------------------------------------------------------------------------------------------------
+Version: 1.7.4
+Date: 2020-05-28
+  Changes:
+    - Correct error in spelling of bonemeal item in recipe
+---------------------------------------------------------------------------------------------------
+Version: 1.7.3
+Date: 2020-05-28
+  Changes:
+    - Add tree module for fast wood forestry
+    - Add sap mk02 breeding
+    - Add guar to several recipes
+    - Added Dingrit space program
+    - Other tweaks and adjustments
+---------------------------------------------------------------------------------------------------
+Version: 1.7.2
+Date: 2020-05-24
+  Changes:
+    - Fixed bug related to trees missing minable property.
+    - Added new background image.
+---------------------------------------------------------------------------------------------------
+Version: 1.7.1
+Date: 2020-05-24
+  Changes:
+    - Added modules do sap, seaweed and moss. (Collect them from water, rocks and trees).
+    - Balanced lots of biomass recipes in compost plant.
+    - Added alt versions of combustion mixtures using biomass instead of coke.
+    - Initial moondrop breeding program
+    - pyHT isnt required anymore to play pyAL
+---------------------------------------------------------------------------------------------------
+Version: 1.7.0
+Date: 2020-05-17
+  Changes:
+    - Added arthurian mk02 breeding
+    - Made adjustment to compost recipe icons
+    - Fixed missing cage and typos
+    - Miscellaneous balance adjustments
+---------------------------------------------------------------------------------------------------
+Version: 1.6.9
+Date: 2020-05-10
+  Changes:
+    - Remodulated all farms to not break factorio module bonus limit
+    - Added yotoi breeding
+    - Fixed error with not all cridren recipes showing in sluaghterhouse
+    - Miscellaneous balance adjustments
+---------------------------------------------------------------------------------------------------
+Version: 1.6.8
+Date: 2020-05-06
+  Changes:
+    - Added Arqads
+    - Rebalanced all maturation recipes
+    - Balanced resveratrol
+    - Nerfed biomass to coke
+    - Remake of the cottongut science ingredients.
+    - Removed support for pyVeganism unofficial mod.
+    - Added ulric breeding basic recipes.
+    - pyPH is now required to play pyAL.
+---------------------------------------------------------------------------------------------------
+Version: 1.6.7
+Date: 2020-05-03
+  Changes:
+    - Added Ulric breeding recipes.
+    - Added new Ulric graphics.
+    - Adjusted Ulric modules.
+    - Fixed trits graphics bug on rotation.
+---------------------------------------------------------------------------------------------------
+Version: 1.6.6
+Date: 2020-04-28
+  Changes:
+    - Fix for pyHT independence.
+---------------------------------------------------------------------------------------------------
+Version: 1.6.5
+Date: 2020-04-28
+  Changes:
+    - Balanced rennea
+    - Added Ocula
+---------------------------------------------------------------------------------------------------
+Version: 1.6.4
+Date: 2020-04-28
+  Changes:
+    - Rebalanced the module speed bonus and machine crafting speeds for rennea and dingrits to avoid module speed bonus cap
+    - Added breeding recipes for rennea modules
+---------------------------------------------------------------------------------------------------
+Version: 1.6.3
+Date: 2020-04-26
+  Changes:
+    - Rebalanced the module speed bonus and machine crafting speeds for Arthurians, cadaveric arum, navens, and yaedols to avooid module speed bonus cap
+    - Added breeding recipes for the higher tier cadaveric arum modules
+    - Balance changes to rennea
+    - Fixed issues with construction drones breaking functionally of farms do to improper event listener in pyAL
+    - Tweaks to cocoons to fix duplicate recipes and slight balance changes
+---------------------------------------------------------------------------------------------------
+Version: 1.6.2
+Date: 2020-04-24
+  Changes:
+    - Fixed bug in mega farm related to factorio 18.20 update.
+---------------------------------------------------------------------------------------------------
+Version: 1.6.1
+Date: 2020-04-23
+  Changes:
+    - Removed productivity from composters
+    - Rebalanced auog modules and and secondary module production recipes
+---------------------------------------------------------------------------------------------------
+Version: 1.6.0
+Date: 2020-04-22
+  Changes:
+    - Added new auog graphics. Be sure to save your game before update. It will may cause overlaps, lose of modules etc.
+    - Updated auog icons and tech.
+    - Fixed small korlex milk stuff.
+    - Locale changes in alien samples.
+    - New icon for nuka-van
+    - Balanced some nanofibrils.
+    - Balanced some fluegas recipes.
+    - Primary adaptations to vrauks (experimental)
+---------------------------------------------------------------------------------------------------
+Version: 1.5.9
+Date: 2020-04-20
+  Changes:
+    - Fixed mistake in upgrade recipe script.
+---------------------------------------------------------------------------------------------------
+Version: 1.5.8
+Date: 2020-04-19
+  Changes:
+    - Fix script error.
+---------------------------------------------------------------------------------------------------
+Version: 1.5.7
+Date: 2020-04-19
+  Changes:
+    - Rebalanced tuuphra modules and added breeding recipes.
+---------------------------------------------------------------------------------------------------
+Version: 1.5.6
+Date: 2020-04-17
+  Changes:
+    - Added late game recipes.
+    - Utility science now requires perfect samples.
+    - Fixed wrong recipe in the upgrade recipes.
+    - Fixed pycp updates.
+    - Space science now requieres yellow-cake.
+    - Balanced atomic bomb and nuka-vans to be proper unlocked.
+---------------------------------------------------------------------------------------------------
+Version: 1.5.5
+Date: 2020-04-12
+  Changes:
+    - Speed up spore collectors.
+    - Tons of coding improvements.
+    - Updates in ALL animals rendering and improved versions.
+    - Added flue gas direct recipes.
+---------------------------------------------------------------------------------------------------
+Version: 1.5.4
+Date: 2020-04-11
+  Changes:
+    - Fixed bug.
+---------------------------------------------------------------------------------------------------
+Version: 1.5.3
+Date: 2020-04-11
+  Changes:
+    - Added tooltips to slaghterhouse gui.
+    - Fixed issue with kmuats not showing in slaughterhouse gui.
+    - Fixed deadlock related to diamagnetic material in empty neuromorphic chip
+    - Add Nuka-van.
+---------------------------------------------------------------------------------------------------
+Version: 1.5.2
+Date: 2020-04-10
+  Changes:
+    - Added new graphics for mukmoux. Will resize stuff.
+    - Lots of balances in a lot of farm buildings.
+    - Fixed locale.
+    - Balanced grod
+    - Balanced recombinant ery
+---------------------------------------------------------------------------------------------------
+Version: 1.5.1
+Date: 2020-04-06
+  Changes:
+    - Fixed error in script
+---------------------------------------------------------------------------------------------------
+Version: 1.5.0
+Date: 2020-04-06
+  Changes:
+    - Fixed deadlock in alien enzymes. Removed diamagnetic material and moved paramagnetic material to earlier unlock.
+---------------------------------------------------------------------------------------------------
+Version: 1.4.9
+Date: 2020-04-02
+  Changes:
+    - Added unlock for MK levels of phytoplankon farms.
+    - Fixed modules in data-array and bio-reactors.
+    - Fixed manure updates.
+---------------------------------------------------------------------------------------------------
+Version: 1.4.8
+Date: 2020-04-01
+  Changes:
+    - Buffed power cycles.
+    - Fixed Trits.
+    - Decreased rennea to lower tech level.
+    - Balanced Growth Hormone and Antiviral.
+---------------------------------------------------------------------------------------------------
+Version: 1.4.7
+Date: 2020-03-31
+  Changes:
+    - Balanced Cridrens
+    - Adapted recipes to glassworks.
+    - Balanced biomass
+    - Balanced Biomass to raw coal .
+    - Balanced tuuphra.
+---------------------------------------------------------------------------------------------------
+Version: 1.4.6
+Date: 2020-03-29
+  Changes:
+    - Balanced all crops for fertilizer better usage.
+    - Removed the remaining biomass alternative recipes.
+    - Hidden all biomass recipes from menu.
+    - Added biomass to coke recipe.
+    - Phadaisus now doesnt need alien enzymes.
+    - Arthurians and Phadais now prefer a fresh cottongut as a snack.
+---------------------------------------------------------------------------------------------------
+Version: 1.4.5
+Date: 2020-03-28
+  Changes:
+    - Fixed desync issues from the composter
+---------------------------------------------------------------------------------------------------
+Version: 1.4.4
+Date: 2020-03-26
+  Changes:
+    - Removed unecessary pipe connections in vat-brain.
+    - Removed duplicated recipes for biomass from wood and logs (sorry viking guy XD)
+    - Re-organized a good chunk of the later tech tree.
+    - Production science now is on pharmagenonics.
+    - Rebalanced growth hormone.
+    - Fixed one kicalk recipe with wrong flue gas.
+    - Allowed prod modules in all food recipes.
+    - Removed productivity bonus from phagnots.
+    - When add Ulric to feed Xenos, the output was increased.
+    - Balanced Cysteine
+    - Dingrits now requiere chemical science pack instead of production science pack.
+---------------------------------------------------------------------------------------------------
+Version: 1.4.3
+Date: ????
+  Changes:
+    - Added Phadaisus.
+    - Added py-science to pharmagenonics.
+    - Stack sizes adjusted.
+    - Fixed som biomass coding.
+    - Changes made to allow play pyAL without pyHT for wimps.
+    - Biomass name tweaks.
+    - Balanced flue gas in botanical cultures.
+    - Added Cermet to neuroprocessors.
+    - Balances in seaweed.
+---------------------------------------------------------------------------------------------------
+Version: 1.4.2
+Date: 2020-03-22
+  Changes:
+    - Added compost plant, tech and recipes.
+    - Fixed and added new cottongut recipes.
+    - Locale fix for vrauks
+    - Fix on caravan recipe.
+    - Added biomass convertion recipe.
+
+---------------------------------------------------------------------------------------------------
+Version: 1.4.1
+Date: 2020-03-21
+  Changes:
+    - Balanced seaweed.
+    - Balanced all manure recipes.
+    - Fixed silver foam deadlock.
+    - Removed prod modules from creature chamber.
+    - Balanced all plants that use manure.
+    - Balanced photomining recipes.
+    - Some tech tree balances.
+    - Fixed caravans.
+---------------------------------------------------------------------------------------------------
+Version: 1.4.0
+Date: 2020-03-18
+  Changes:
+    - Re balanced generators.
+    - Added new tech level for domestication.
+    - Small changes in neuromorphic chips.
+    - Fixed fish modules and buildings.
+    - Fixed Cottongut lard.
+    - Moved Caravans to Domestication 1.
+    - Domestication 1 now is a red tech.
+    - Dingrido now is a blue tech.
+    - Improved dried grod recipe is uses hot-air.
+    - Added early recipes for pyphoon bay.
+    - Changed generator recipes.
+
+---------------------------------------------------------------------------------------------------
+Version: 1.3.9
+Date: 2020-03-17
+  Changes:
+    - Fixed cottongut random lard.
+    - Buffed urea from blood.
+---------------------------------------------------------------------------------------------------
+Version: 1.3.8
+Date: 2020-03-16
+  Changes:
+    - Fix research center initial level.
+---------------------------------------------------------------------------------------------------
+Version: 1.3.7
+Date: 2020-03-16
+  Changes:
+    - Added Research centers.
+    - Migrated lots of recipes to research center.
+    - Cottongut food now requieres bio samples.
+    - Fixed cotongut recipes.
+    - Crawdad buff
+---------------------------------------------------------------------------------------------------
+Version: 1.3.6
+Date: 2020-03-15
+  Changes:
+    - Fixed cottongut tech
+---------------------------------------------------------------------------------------------------
+Version: 1.3.5
+Date: 2020-03-15
+  Changes:
+    - Added Prandium Labs.
+    - Added Cottongut rendering and farming mechanics.
+    - Added science boost recipes until py-science.
+    - Fixed a bug where py-science was disabled.
+    - Fixed error in script related to missing character.
+    - Buff in fungal substrate recipes.
+    - Disabled vanilla plastic recipe.
+    - Migration file updated.
+    - Sea sponge fix.
+    - Bhoddos now have its own tech tree.
+---------------------------------------------------------------------------------------------------
+Version: 1.3.4
+Date: 2020-03-14
+  Changes:
+    - Fixed crawdad recipe v 2.0
+---------------------------------------------------------------------------------------------------
+Version: 1.3.3
+Date: 2020-03-14
+  Changes:
+    - Fixed crawdad recipe.
+---------------------------------------------------------------------------------------------------
+Version: 1.3.2
+Date: 2020-03-14
+  Changes:
+    - Added Crawdad
+    - Balances for Dingrido
+    - Added raw data for future updates
+    - Removed all the productivity where it shouldnt be
+    - Buff in generators and their parts, fuels and recipes.
+    - Balanced pyphoon bay recipes.
+    - Increased pollution absorption values in all pyAl organic buildings.
+    - Fixed some silly food recipe errors.
+    - Added bonemeal in organ printing.
+    - Nerfed basic plastic recipe.
+    - Nerfed production-science bat brain recipe.
+    - Fixed Zipir tech unlock problem.
+    - Fixed phytomining sulfur recipe when pyHT is enabled.
+    - Fixed bug with Ulric needing raw-fiber when pyHT isnt enabled.
+    - Phagnots rebalance.
+    - Neuroprocessors doesnt requiere transistors anymore.
+    - Nerfed vanadium.
+    - Improved bedding recipe.
+    - Enabled extra moss recipe when pyHT is enabled.
+    - Fixed Bhoddos icon.
+---------------------------------------------------------------------------------------------------
+Version: 1.3.1
+Date: 2020-03-03
+  Changes:
+    - Adjustments to kicalk upgrades
+    - Added missing module icons for plants and fungi
+    - Standardized creature egg stack sizes
+---------------------------------------------------------------------------------------------------
+Version: 1.3.0
+Date: 2020-03-01
+  Changes:
+    - Adjustments to phagnot and cobalt
+---------------------------------------------------------------------------------------------------
+Version: 1.2.9
+Date: 2020-02-29
+  Changes:
+    - Fixed an script error for pycoaltbaa
+---------------------------------------------------------------------------------------------------
+Version: 1.2.8
+Date: 2020-02-29
+  Changes:
+    - Added Dingridos.
+---------------------------------------------------------------------------------------------------
+Version: 1.2.7
+Date: 2020-02-28
+  Changes:
+    - Disabled excessive logging
+---------------------------------------------------------------------------------------------------
+Version: 1.2.6
+Date: 2020-02-28
+  Changes:
+    - Fixed bugs with farm disable script not checking all farms
+---------------------------------------------------------------------------------------------------
+Version: 1.2.5
+Date: 2020-02-27
+  Changes:
+    - Fixed caged phadai was in dingrits spike recipe
+    - Add script to disable any building that doesnt have a farm module
+    - Add icon to display when farm is missing modules
+---------------------------------------------------------------------------------------------------
+Version: 1.2.4
+Date: 2020-02-25
+  Changes:
+    - Fixed that moondrop modules were disabled for moondrop methane recipes
+---------------------------------------------------------------------------------------------------
+Version: 1.2.3
+Date: 2020-02-24
+  Changes:
+    - Fixed error caused by robots building farms attempting to display message
+    - Balanced moondrop
+    - Adjusted plant and animal stack sizes
+---------------------------------------------------------------------------------------------------
+Version: 1.2.2
+Date: 2020-02-24
+  Changes:
+    - Added photophore recipes.
+    - Added photophore improved recipe.
+    - Fixed vrauks lastest recipes.
+    - Fixed Korlex improved blood extraction.
+    - Fixed Cobalt-sulfate recipe.
+    - Added Moondrop to new mechanics.
+    - Added Idiot-proof message when ploping some buildings.
+    - Balanced pheromone uses.
+---------------------------------------------------------------------------------------------------
+Version: 1.2.1
+Date: 2020-02-21
+  Changes:
+    - Fixed pyHT bug based on pyAL
+---------------------------------------------------------------------------------------------------
+Version: 1.2.0
+Date: 2020-02-20
+  Changes:
+    - Fixed phagnot tech
+---------------------------------------------------------------------------------------------------
+Version: 1.1.9
+Date: 2020-02-19
+  Changes:
+    - Fixed labs not having py science pack
+---------------------------------------------------------------------------------------------------
+Version: 1.1.8
+Date: 2020-02-18
+  Changes:
+    - Grammar check
+    - Navens correct tech
+    - Mukmoux pasture mk01 fixed
+    - Fixed crafting speed of biofactories
+---------------------------------------------------------------------------------------------------
+Version: 1.1.7
+Date: 2020-02-17
+  Changes:
+    - Fixed Ralesia
+---------------------------------------------------------------------------------------------------
+Version: 1.1.6
+Date: 2020-02-16
+  Changes:
+    - Increased flask output.
+---------------------------------------------------------------------------------------------------
+Version: 1.1.5
+  Balance:
+    - Adjust bhoddos sample
+---------------------------------------------------------------------------------------------------
+Version: 1.1.4
+  Balance:
+    - Fixed glassware
+---------------------------------------------------------------------------------------------------
+Version: 1.1.3
+  Balance:
+    - Fixed kicalk plantaions missing productivity
+---------------------------------------------------------------------------------------------------
+Version: 1.1.2
+  Balance:
+    - Fixed utility science recipe
+    - Added dried meat recipe for when pyhightech is disabled
+---------------------------------------------------------------------------------------------------
+Version: 1.1.1
+  Balance:
+    - Fixed Ralesia recipes
+    - Added new glassware recipes
+---------------------------------------------------------------------------------------------------
+Version: 1.1.0
+  Balance:
+    - Added mechanics to Fawogae
+    - Fixed Xenos animation
+    - Removed duplicate recipe when pyPH is active
+    - Rebalanced guar-niobium phytomining production
+---------------------------------------------------------------------------------------------------
+Version: 1.0.9
+  Balance:
+    - Balanced some foods
+    - Fixed the animals beacon abuse.
+    - buffed coal from navens
+    - Fixed some exploits, you dirt cheaters!
+    - Balanced collectors to return stuff correctly
+---------------------------------------------------------------------------------------------------
+Version: 1.0.8
+  Balance:
+    - Fixed issue with loading pyal in old saves
+    - Fixed issue with kicalk using wrong dna pack
+    - "fixed" fawogae
+    - Started rebalancing machine speeds per tier
+---------------------------------------------------------------------------------------------------
+Version: 1.0.7
+  Balance:
+    - Clean up code.
+    - Food balance.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.6
+  Balance:
+    - Some balances
+---------------------------------------------------------------------------------------------------
+Version: 1.0.5
+  Balance:
+    - Initial release

@@ -1,0 +1,88 @@
+
+-- update biofluid tank sizes
+for _, surface in pairs(game.surfaces) do
+    local tanks = surface.find_entities_filtered{name = "provider-tank"}
+    for _, tank in ipairs(tanks) do
+        if tank.valid then
+            local position = tank.position
+            local direction = tank.direction
+            local force = tank.force
+			local fluids = {}
+			
+			local unit_number = tank.unit_number
+			
+			local settings = storage.biofluid_providers[unit_number]
+			storage.biofluid_providers[unit_number] = nil
+			
+            for i=1, math.huge do
+                local fluid = tank.get_fluid(i)
+                if not fluid then break end
+				fluids[i] = fluid
+			end
+			
+            tank.destroy()
+            local new_tank = surface.create_entity{
+                name = "provider-tank",
+                position = position,
+                direction = direction,
+                force = force
+            }
+			
+			settings.entity = new_tank	
+			storage.biofluid_providers[new_tank.unit_number] = settings
+			
+            if new_tank and #fluids > 0 then
+				for i=1, #fluids do
+					new_tank.set_fluid(i, fluids[i])
+				end
+            end
+			
+        end
+    end
+end
+
+
+
+for _, surface in pairs(game.surfaces) do
+    local tanks = surface.find_entities_filtered{name = "requester-tank"}
+    for _, tank in ipairs(tanks) do
+        if tank.valid then
+            local position = tank.position
+            local direction = tank.direction
+            local force = tank.force
+			local fluids = {}
+			
+			local unit_number = tank.unit_number
+			
+            for i=1, math.huge do
+                local fluid = tank.get_fluid(i)
+                if not fluid then break end
+				fluids[i] = fluid
+			end
+			local settings = storage.biofluid_requesters[unit_number]
+			storage.biofluid_requesters[unit_number] = nil
+			
+            tank.destroy()
+            local new_tank = surface.create_entity{
+                name = "requester-tank",
+                position = position,
+                direction = direction,
+                force = force
+            }
+			
+			settings.entity = new_tank
+			storage.biofluid_requesters[new_tank.unit_number] = settings
+			
+            if new_tank and #fluids > 0 then
+				for i=1, #fluids do
+					new_tank.set_fluid(i, fluids[i])
+				end
+            end
+			
+        end
+    end
+end
+
+
+Biofluid.built_pipe()
+

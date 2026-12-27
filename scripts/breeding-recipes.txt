@@ -1,0 +1,33 @@
+
+--Breeding recipes started
+
+mk02:
+cadaveric
+rennea
+tuuphra
+ulric
+vrauks
+
+
+mk03:
+
+
+mk04:
+
+
+--Breeding recipes completed
+
+mk02:
+arqad
+arthurian
+auog
+
+mk03:
+arqad
+arthurian
+auog
+
+mk04:
+arqad
+arthurian
+auog
