@@ -20,7 +20,9 @@ RECIPE {
     results = {
         {type = "item", name = "navens", amount = 2},
     },
-    icons = py.composite_icon("navens", "navens-codex")
+    icons = py.composite_icon("navens", "navens-codex"),
+    subgroup = "py-alienlife-navens",
+    order = "a-sample",
 }:add_unlock("navens")
 
 RECIPE {
