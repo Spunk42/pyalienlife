@@ -57,6 +57,7 @@ if data then
             name = "sap-tree-mulch-mk0" .. i,
             energy_required = 20,
             enabled = false,
+            hide_from_signal_gui = false,
             categories = {"wpu"},
             ingredients = {
                 i == 1 and {type = "item", name = "sap-tree", amount = 1} or {type = "item", name = "sap-tree-mk0" .. i, amount = 1}
@@ -77,7 +78,9 @@ if data then
                 {icon = "__pyalienlifegraphics3__/graphics/icons/chainsaw.png"},
             },
             icon_size = 64,
-            main_product = "saps"
+            main_product = "saps",
+            subgroup = "py-alienlife-sap",
+            order = "c-mulch-mk0" .. i,
         }}
     end
 end
