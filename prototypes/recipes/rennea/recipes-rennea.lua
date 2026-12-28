@@ -21,7 +21,9 @@ RECIPE {
     results = {
         {type = "item", name = "rennea", amount = 2},
     },
-    icons = py.composite_icon("rennea", "rennea-codex")
+    icons = py.composite_icon("rennea", "rennea-codex"),
+    subgroup = "py-alienlife-rennea",
+    order = "a-sample",
 }:add_unlock("rennea")
 
 RECIPE {
@@ -73,6 +75,8 @@ RECIPE {
     results = {
         {type = "item", name = "rennea-seeds", amount = 7}
     },
+    subgroup = "py-alienlife-rennea",
+    order = "c-aa-seeds",
 }:add_unlock("rennea")
 
 
