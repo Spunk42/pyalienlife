@@ -20,7 +20,9 @@ RECIPE {
     results = {
         {type = "item", name = "kicalk", amount = 1},
     },
-    icons = py.composite_icon("kicalk", "kicalk-codex")
+    icons = py.composite_icon("kicalk", "kicalk-codex"),
+    subgroup = "py-alienlife-kicalk",
+    order = "a-sample"
 }:add_unlock("kicalk")
 
 RECIPE {
