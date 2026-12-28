@@ -624,7 +624,9 @@ RECIPE {
         {type = "fluid", name = "bacteria-1",    amount = 11, ignored_by_productivity = 10, ignored_by_stats = 10},
     },
     main_product = "bacteria-1",
-    allow_productivity = true
+    allow_productivity = true,
+    subgroup = "py-alienlife-microorganism",
+    order = "b-bacteria-2"
 }:add_unlock("biotech-mk03")
 
 RECIPE {
