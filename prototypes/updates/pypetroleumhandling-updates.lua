@@ -46,7 +46,9 @@ TECHNOLOGY("plastics"):set_fields {prerequisites = {}}
 
 --Guar--
 data.raw.item["guar-seeds"].subgroup = "py-alienlife-guar"
-data.raw.item["guar-seeds"].order = "g-bg"
+data.raw.item["guar-seeds"].order = "c-seeds"
+data.raw.item["guar-gum"].subgroup = "py-alienlife-guar"
+data.raw.item["guar-gum"].order = "z"
 
 ----RECIPES----
 RECIPE("soot-to-iron"):remove_unlock("oil-sands"):add_unlock("soot-separation")
@@ -58,12 +60,20 @@ RECIPE("soot-to-silver"):remove_unlock("oil-sands"):add_unlock("soot-separation"
 RECIPE("soot-to-gold"):remove_unlock("oil-sands"):add_unlock("soot-separation")
 
 RECIPE("guar-separation"):remove_unlock("oil-machines-mk02")
+data.raw.recipe["guar-separation"].hidden = true
 RECIPE("guar-01"):remove_unlock("oil-machines-mk01")
+data.raw.recipe["guar-01"].hidden = true
 RECIPE("guar-02"):remove_unlock("coal-processing-2")
+data.raw.recipe["guar-02"].hidden = true
 RECIPE("guar-03"):remove_unlock("coal-processing-2")
+data.raw.recipe["guar-03"].hidden = true
 RECIPE("guar-04"):remove_unlock("coal-processing-2")
+data.raw.recipe["guar-04"].hidden = true
 RECIPE("guar-05"):remove_unlock("fertilizer")
+data.raw.recipe["guar-05"].hidden = true
 RECIPE("guar-gum"):add_unlock("guar")
+data.raw.recipe["guar-gum"].subgroup = nil
+data.raw.recipe["guar-gum"].order = nil  --should inherit from item
 
 ITEM("guar-gum-plantation"):subgroup_order("py-alienlife-farm-buildings-mk01", "a")
 ITEM("guar-gum-plantation-mk02"):subgroup_order("py-alienlife-farm-buildings-mk02", "a")
