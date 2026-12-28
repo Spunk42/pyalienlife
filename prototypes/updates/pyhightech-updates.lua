@@ -406,6 +406,10 @@ RECIPE("raw-fiber"):remove_unlock("fertilizer"):set_fields {enabled = false}
 RECIPE("raw-fiber2"):remove_unlock("basic-electronics"):set_fields {enabled = false}
 --RECIPE('raw-fiber3'):remove_unlock('basic-electronics'):set_fields {enabled = false}
 RECIPE("raw-fiber4"):remove_unlock("kicalk"):set_fields {enabled = false}
+data.raw.recipe["raw-fiber"].hidden = true
+data.raw.recipe["raw-fiber2"].hidden = true
+data.raw.recipe["raw-fiber3"].hidden = true
+data.raw.recipe["raw-fiber4"].hidden = true
 RECIPE("dms"):subgroup_order("py-alienlife-cadaveric", "a"):remove_unlock("basic-electronics")
 RECIPE("cobalt-fluoride"):replace_ingredient("chromium", "reo")
 RECIPE("micro-fiber"):remove_unlock("microfibers"):add_unlock("filtration")
@@ -732,6 +736,8 @@ RECIPE {
     results = {
         {type = "item", name = "raw-fiber", amount = 5},
     },
+    subgroup = "py-alienlife-fiber",
+    order = "a-raw-b",
 }:add_unlock("kicalk")
 
 RECIPE {
@@ -1390,6 +1396,8 @@ RECIPE {
         {type = "item", name = "raw-fiber", amount = 40},
     },
     allow_productivity = true,
+    subgroup = "py-alienlife-fiber",
+    order = "a-raw-d",
     --main_product = 'casein-pulp-01',
 }:add_unlock("biotech-mk03")
 
