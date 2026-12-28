@@ -19,7 +19,9 @@ RECIPE {
     results = {
         {type = "item", name = "cridren", amount = 2},
     },
-    icons = py.composite_icon("cridren", "cridren-codex")
+    icons = py.composite_icon("cridren", "cridren-codex"),
+    subgroup = "py-alienlife-cridren",
+    order = "a-sample"
 }:add_unlock("cridren")
 
 RECIPE {
