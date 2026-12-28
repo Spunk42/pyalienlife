@@ -21,7 +21,9 @@ RECIPE {
     results = {
         {type = "item", name = "yotoi", amount = 2},
     },
-    icons = py.composite_icon("yotoi", "yotoi-codex")
+    icons = py.composite_icon("yotoi", "yotoi-codex"),
+    subgroup = "py-alienlife-yotoi",
+    order = "a-sample",
 }:add_unlock("yotoi")
 
 RECIPE {
