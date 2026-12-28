@@ -24,8 +24,8 @@ FLUID {
     flow_color = {r = 1, g = 1, b = 1},
     max_temperature = 100,
     gas_temperature = 15,
-    subgroup = "py-alienlife-fluids",
-    order = "f"
+    subgroup = "py-alienlife-cadaveric",
+    order = "z-juice-mk02"
 }
 
 FLUID {
@@ -38,8 +38,8 @@ FLUID {
     flow_color = {r = 1, g = 1, b = 1},
     max_temperature = 100,
     gas_temperature = 15,
-    subgroup = "py-alienlife-fluids",
-    order = "f"
+    subgroup = "py-alienlife-cadaveric",
+    order = "z-juice-mk03"
 }
 
 FLUID {
@@ -52,6 +52,6 @@ FLUID {
     flow_color = {r = 1, g = 1, b = 1},
     max_temperature = 100,
     gas_temperature = 15,
-    subgroup = "py-alienlife-fluids",
-    order = "f"
+    subgroup = "py-alienlife-cadaveric",
+    order = "z-juice-mk04"
 }
