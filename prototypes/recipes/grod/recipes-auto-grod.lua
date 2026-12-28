@@ -1,3 +1,63 @@
+py.autorecipes {
+	name = "grod",
+	categories = {"grod"},
+	main_product = "grod",
+	subgroup = "py-alienlife-grod",
+	order = "b-grod",
+	number_icons = true,
+	mats =
+	{
+		--logistic
+		{
+			ingredients =
+			{
+				{name = "grod-seeds", amount = 5},
+				{name = "urea",       amount = 10,  fallback = "manure"},
+				{name = "water",      amount = 500, fluidbox_index = 1},
+				{name = "limestone",  amount = 5},
+				{name = "soil",       amount = 10},
+			}--[[@as data.IngredientPrototype[] ]],
+			results =
+			{
+				{name = "grod", amount = 10},
+			}--[[@as data.ProductPrototype[] ]],
+			crafting_speed = 150,
+			tech = "grod"
+		},
+		--py
+		{
+			ingredients =
+			{
+				{name = "fertilizer", amount = 5},
+				{name = "ash",        amount = 10},
+				{name = "biomass",    amount = 5},
+			},
+			results =
+			{
+				{name = "grod", add_amount = 7}
+			},
+			crafting_speed = 110,
+			tech = "grod-mk02"
+		},
+		--chem
+		{
+			ingredients =
+			{
+				{name = "coarse",         amount = 6},
+				{name = "pesticide-mk01", amount = 2},
+				{name = "slacked-lime",   amount = 20, fluidbox_index = 2},
+			},
+			results =
+			{
+				{name = "grod", add_amount = 10}
+			},
+			crafting_speed = 70,
+			tech = "grod-mk03"
+		},
+		--production
+		{
+			ingredients =
+			{
 py.autorecipes{
     name = "grod",
     categories = {"grod"},
