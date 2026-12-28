@@ -20,7 +20,9 @@ RECIPE {
     results = {
         {type = "item", name = "grod", amount = 1},
     },
-    icons = py.composite_icon("grod", "grod-codex")
+    icons = py.composite_icon("grod", "grod-codex"),
+    subgroup = "py-alienlife-grod",
+    order = "a-sample",
 }:add_unlock("grod")
 
 RECIPE {
